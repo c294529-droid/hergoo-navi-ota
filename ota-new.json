@@ -1,15 +1,15 @@
 {
-  "encodedSize": 13270310,
-  "notes": "navinative55：OTA清單分段順序檢查——缺段/亂序/重號/整檔混分段在下載前白話拒絕，不再整包下載完才驗證失敗重試；正確分段與單一連結相容。介面/小車/引擎不變。",
-  "sha256": "53e3af5be0935bdecc202a07444dbba55bfec73b11edad862c6bbb86a73511f5",
-  "size": 9823475,
+  "encodedSize": 13275842,
+  "notes": "navinative56：自動更新優先——啟動/回前景自動檢查、每3小時再查，有新版背景自動下載，導航中不打斷、結束導航才提示安裝，失敗自動退避重試；手動檢查/貼連結/剪貼簿/清除保留備援。最後一下要點系統安裝確認（Android 不能靜默安裝）。介面/小車/引擎不變。",
+  "sha256": "5b5d0e5957b4a0f8a9392d025999199021aaccc73f62b8059ee2d8a64e49af0b",
+  "size": 9827571,
   "urls": [
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part01",
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part02",
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part03",
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part04",
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part05"
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part01",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part02",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part03",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part04",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part05"
   ],
-  "versionCode": 55,
+  "versionCode": 56,
   "versionName": "新版V1.0"
 }
