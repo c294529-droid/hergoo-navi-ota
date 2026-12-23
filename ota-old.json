@@ -1,7 +1,7 @@
 {
-  "notes": "navi93：OTA下載進度修復——伺服器沒給檔案大小時定期回報已下載量，不再停0%被誤判逾時；加10分鐘總時限防慢速滴漏卡住。介面/小車/引擎不變。",
-  "sha256": "f0064b246929cee3fa4b34ece449ba0efdc4d48a52d05ac162b27ced7ae04dc8",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi93.apk.b64",
-  "versionCode": 93,
+  "notes": "navi94：OTA自動更新優先＋手動預備——開啟App/回到前景(滿1小時)/每3小時自動檢查GitHub新版，有新版自動背景下載驗證(sha256/包名/簽章/版本)，導航中只下載不跳框、結束導航或回設定頁才提示跳系統安裝確認(Android規定最後一下要你點，不能靜默安裝)；自動失敗退避重試5/15/45/120分鐘不洗版，舊貼上連結不擋自動檢查，安裝後自動清連結。設定保留檢查更新/剪貼簿/貼連結/清除手動預備。介面/小車/引擎不變。",
+  "sha256": "6dafb67c03ad52ebf32b6e420c32e6b205671ae553bbe5f365f55e36100589d3",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi94.apk.b64",
+  "versionCode": 94,
   "versionName": "舊版V1.0"
 }
