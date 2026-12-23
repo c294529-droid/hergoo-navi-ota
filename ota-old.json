@@ -1,7 +1,7 @@
 {
-  "notes": "V1.9：介面參數鎖定（字105%、框高10、邊框4）。",
-  "sha256": "20cbd1e96a3b74e7591ef4e59b2a12c638f1da89cedd1df0743257f688191afd",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi107.apk.b64",
-  "versionCode": 107,
-  "versionName": "小蔡導航V1.9"
+  "notes": "V2.2：抽屜字與欄位可自定義調整，調好傳回鎖定。",
+  "sha256": "eb82e489956242de3611c7f2b9e61d7903648c27a5243e923d0a4cae7ef16597",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi110.apk.b64",
+  "versionCode": 110,
+  "versionName": "小蔡導航V2.2"
 }
