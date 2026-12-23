@@ -1,7 +1,7 @@
 {
-  "notes": "V1.7：框高度最低可調到10px。",
-  "sha256": "6d2a2d78c1e41fdbb7ead1dd133f9286225f60f781f87cb8415198a1c1174cca",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi105.apk.b64",
-  "versionCode": 105,
-  "versionName": "小蔡導航V1.7"
+  "notes": "V1.8：框高度調整立即生效，拉多少變多少。",
+  "sha256": "fb45e009ef2b7c3b5c37090949e7c9809d37e43e47c377e2548e1975a73584fa",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi106.apk.b64",
+  "versionCode": 106,
+  "versionName": "小蔡導航V1.8"
 }
