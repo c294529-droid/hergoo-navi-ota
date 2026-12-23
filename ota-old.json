@@ -1,7 +1,7 @@
 {
-  "notes": "V1.8：框高度調整立即生效，拉多少變多少。",
-  "sha256": "fb45e009ef2b7c3b5c37090949e7c9809d37e43e47c377e2548e1975a73584fa",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi106.apk.b64",
-  "versionCode": 106,
-  "versionName": "小蔡導航V1.8"
+  "notes": "V1.9：介面參數鎖定（字105%、框高10、邊框4）。",
+  "sha256": "20cbd1e96a3b74e7591ef4e59b2a12c638f1da89cedd1df0743257f688191afd",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi107.apk.b64",
+  "versionCode": 107,
+  "versionName": "小蔡導航V1.9"
 }
