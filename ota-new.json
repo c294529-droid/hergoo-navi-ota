@@ -1,15 +1,15 @@
 {
-  "encodedSize": 13275842,
-  "notes": "navinative56：自動更新優先——啟動/回前景自動檢查、每3小時再查，有新版背景自動下載，導航中不打斷、結束導航才提示安裝，失敗自動退避重試；手動檢查/貼連結/剪貼簿/清除保留備援。最後一下要點系統安裝確認（Android 不能靜默安裝）。介面/小車/引擎不變。",
-  "sha256": "5b5d0e5957b4a0f8a9392d025999199021aaccc73f62b8059ee2d8a64e49af0b",
-  "size": 9827571,
+  "encodedSize": 13281378,
+  "notes": "navinative57（versionCode 57）：軟體內看得到版本號與更新內容——抽屜／設定／關於顯示目前版本與本版內容，檢查更新／已是最新／自動下載完成提示顯示新版版號與更新內容。FM／網路優化：慢啟動單連結電台（如南投99.7）連線等待拉長，不再被誤殺重連；好事989已知404主連結改備用連結優先；收藏電台預連改開FM面板時才做，不再閒置每5分鐘背景連線耗流量。介面／小車／引擎／導航手感不變。",
+  "sha256": "96f045461052889c232339cc5e191b6244e7c26d9528384a1fae2e715e2de2d7",
+  "size": 9831667,
   "urls": [
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part01",
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part02",
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part03",
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part04",
-    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative56.apk.b64.part05"
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative57.apk.b64.part01",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative57.apk.b64.part02",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative57.apk.b64.part03",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative57.apk.b64.part04",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative57.apk.b64.part05"
   ],
-  "versionCode": 56,
-  "versionName": "新版V1.0"
+  "versionCode": 57,
+  "versionName": "新版V1.0 (57)"
 }
