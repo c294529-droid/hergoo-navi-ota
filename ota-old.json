@@ -1,7 +1,7 @@
 {
-  "notes": "V2.2：抽屜字與欄位可自定義調整，調好傳回鎖定。",
-  "sha256": "eb82e489956242de3611c7f2b9e61d7903648c27a5243e923d0a4cae7ef16597",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi110.apk.b64",
-  "versionCode": 110,
-  "versionName": "小蔡導航V2.2"
+  "notes": "V2.3：抽屜參數鎖定，刪除離線快取與路線最佳化。",
+  "sha256": "a746de1f40bb7c328d21391c2681ce0321f7d945abd053b6fe603edd6ca53161",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi111.apk.b64",
+  "versionCode": 111,
+  "versionName": "小蔡導航V2.3"
 }
