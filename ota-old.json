@@ -1,7 +1,7 @@
 {
-  "notes": "navi98：小蔡導航 V1.0——導航路線上前方 1 公里內所有測速照相／闖紅燈／科技執法／事故／施工分段通知：1 公里語音通知、500 公尺再通知、200 公尺再通知、60 公尺嗶嗶兩聲、通過時語音說已通過；距離以規劃路線前方沿程計算，不在路線上／身後／反向不誤報。設定「線上更新」更新內容只保留最後一版；整個設定改捲軸（標題與關閉固定、中間捲動），太長不用一直拉整頁。邏輯／運算／網路／廣播持續優化，每 6 小時檢查優化一次，發現問題再更新。其他介面、小車、引擎、FM、500 公尺面板不變。",
-  "sha256": "85b470ab685d7d10406b3d21d40066f13f1c2468fe42cf8fcd42bfc8aed278b6",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi98.apk.b64",
-  "versionCode": 98,
-  "versionName": "小蔡導航V1.0"
+  "notes": "V1.1：設定更新內容只留最新一版、說明縮短；版號 V1.1（往後 V1.2、V1.3…）。",
+  "sha256": "4b532cb31dc34fc7b9c9c5554517c5307235db08089c9a01cbfef46a77edfc42",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi99.apk.b64",
+  "versionCode": 99,
+  "versionName": "小蔡導航V1.1"
 }
