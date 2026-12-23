@@ -1,1 +1,7 @@
-{"notes":"navi92：只改OTA——內建預設更新來源改GitHub永久清單ota-old.json（留空直接按檢查更新），清單url以.apk.b64結尾時串流base64解碼成APK再走既有sha256/包名/簽章/版本驗證與系統安裝確認，進度/剪貼簿更新/OTA後自動清網址保留。介面/小車/引擎不變。","sha256":"65f299ec6308ed1892229cb7d241a1db13a146c8aaca33e9366b96bc3600f83c","url":"https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi92.apk.b64","versionCode":92,"versionName":"舊版V1.0"}
+{
+  "notes": "navi93：OTA下載進度修復——伺服器沒給檔案大小時定期回報已下載量，不再停0%被誤判逾時；加10分鐘總時限防慢速滴漏卡住。介面/小車/引擎不變。",
+  "sha256": "f0064b246929cee3fa4b34ece449ba0efdc4d48a52d05ac162b27ced7ae04dc8",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi93.apk.b64",
+  "versionCode": 93,
+  "versionName": "舊版V1.0"
+}

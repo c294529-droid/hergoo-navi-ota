@@ -1,1 +1,15 @@
-{"encodedSize": 13270310, "notes": "navinative54：只改OTA——清單支援 urls 分段下載（.apk.b64.part01…依序串流base64解碼），單一 url 相容，sha256/包名/簽章/版本驗證、OTA後清網址、版號顯示保留。介面/小車/引擎不變。v53 無法讀分段清單，需先手動安裝 v54，之後一鍵更新走分段。", "sha256": "5141cb6b7a87b891ee7b566862c354e2430a2dfe436a150fc48994ad9c887624", "size": 9823475, "urls": ["https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative54.apk.b64.part01", "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative54.apk.b64.part02", "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative54.apk.b64.part03", "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative54.apk.b64.part04", "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative54.apk.b64.part05"], "versionCode": 54, "versionName": "新版V1.0"}
+{
+  "encodedSize": 13270310,
+  "notes": "navinative55：OTA清單分段順序檢查——缺段/亂序/重號/整檔混分段在下載前白話拒絕，不再整包下載完才驗證失敗重試；正確分段與單一連結相容。介面/小車/引擎不變。",
+  "sha256": "53e3af5be0935bdecc202a07444dbba55bfec73b11edad862c6bbb86a73511f5",
+  "size": 9823475,
+  "urls": [
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part01",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part02",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part03",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part04",
+    "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navinative55.apk.b64.part05"
+  ],
+  "versionCode": 55,
+  "versionName": "新版V1.0"
+}
