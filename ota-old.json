@@ -1,7 +1,7 @@
 {
-  "notes": "V2.7：區間測速離開不再反向誤報、搜尋選定後清單不復活、稀疏路段轉彎橫幅與ETA修正、更快路線不再誤判、台中銀行等不再誤判外縣市，含網路取消／逾時與廣播焦點等多項修正。",
-  "sha256": "6aaf62b82c5e0f88303c648265fbfd1d1ed26794b0b380b19c760cda0a576c0e",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi115.apk.b64",
-  "versionCode": 115,
-  "versionName": "小蔡導航V2.7"
+  "notes": "V2.8：紅綠燈倒計移到導航小圖右邊並排、引擎熱路徑優化、定位錨點精準修正、地圖不亂轉（羅盤防抖）。",
+  "sha256": "931cf3c0e94aa98361e5c8e18323d3bf78b4100c6de25053221ca254962ff74c",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi116.apk.b64",
+  "versionCode": 116,
+  "versionName": "小蔡導航V2.8"
 }
