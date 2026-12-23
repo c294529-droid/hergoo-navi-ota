@@ -1,7 +1,7 @@
 {
-  "notes": "V2.5：真實岔路／交流道小圖、紅綠燈模擬倒計，定位與警示修正。",
-  "sha256": "d273f95d7cbc1f4f52758cbaa1d4647b4a75078adadda5069e51b8e1600f892e",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi113.apk.b64",
-  "versionCode": 113,
-  "versionName": "小蔡導航V2.5"
+  "notes": "V2.6：真實岔路／交流道小圖、紅綠燈模擬倒計，含15項邏輯／網路／廣播修正。",
+  "sha256": "1f9b92dcdfe6581f293909a0e047784024e88324cfb7a85defad736ae7bf3f4e",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi114.apk.b64",
+  "versionCode": 114,
+  "versionName": "小蔡導航V2.6"
 }
