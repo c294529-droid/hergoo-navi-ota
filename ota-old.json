@@ -1,7 +1,7 @@
 {
-  "notes": "V1.1：設定更新內容只留最新一版、說明縮短；版號 V1.1（往後 V1.2、V1.3…）。",
-  "sha256": "4b532cb31dc34fc7b9c9c5554517c5307235db08089c9a01cbfef46a77edfc42",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi99.apk.b64",
-  "versionCode": 99,
-  "versionName": "小蔡導航V1.1"
+  "notes": "V1.2：設定排版改兩欄等寬卡片、分區標題與專業開關，字體對齊好看。",
+  "sha256": "1b23aa77ffd7d1fb04cc0f8135bd1318aa1aadf78b62c88abbe735e5624ff751",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi100.apk.b64",
+  "versionCode": 100,
+  "versionName": "小蔡導航V1.2"
 }
