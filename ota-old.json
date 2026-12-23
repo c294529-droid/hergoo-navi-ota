@@ -1,6 +1,6 @@
 {
   "notes": "V2.8：紅綠燈倒計移到導航小圖右邊並排、引擎熱路徑優化、定位錨點精準修正、地圖不亂轉（羅盤防抖）。",
-  "sha256": "931cf3c0e94aa98361e5c8e18323d3bf78b4100c6de25053221ca254962ff74c",
+  "sha256": "cf88e3049d25e4c1d1e134e05b6b7c556a6a329a67c0f642a2c5eec35c3950f7",
   "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi116.apk.b64",
   "versionCode": 116,
   "versionName": "小蔡導航V2.8"
