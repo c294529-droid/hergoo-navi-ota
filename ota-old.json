@@ -1,7 +1,7 @@
 {
-  "notes": "V2.6：真實岔路／交流道小圖、紅綠燈模擬倒計，含15項邏輯／網路／廣播修正。",
-  "sha256": "1f9b92dcdfe6581f293909a0e047784024e88324cfb7a85defad736ae7bf3f4e",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi114.apk.b64",
-  "versionCode": 114,
-  "versionName": "小蔡導航V2.6"
+  "notes": "V2.7：區間測速離開不再反向誤報、搜尋選定後清單不復活、稀疏路段轉彎橫幅與ETA修正、更快路線不再誤判、台中銀行等不再誤判外縣市，含網路取消／逾時與廣播焦點等多項修正。",
+  "sha256": "6aaf62b82c5e0f88303c648265fbfd1d1ed26794b0b380b19c760cda0a576c0e",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi115.apk.b64",
+  "versionCode": 115,
+  "versionName": "小蔡導航V2.7"
 }
