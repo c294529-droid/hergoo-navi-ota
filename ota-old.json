@@ -1,7 +1,7 @@
 {
-  "notes": "V1.3：設定新增介面自定義，字大小／框圓角內距間距／欄數／主色自己調，複製參數傳回鎖定。",
-  "sha256": "0bab155dc1456de8329eb48e858229436d7c2d89f59c442595fd6c2bf8567824",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi101.apk.b64",
-  "versionCode": 101,
-  "versionName": "小蔡導航V1.3"
+  "notes": "V1.4：文字也能自定義，粗細／字距／行高／副標大小／文字與副標顏色／對齊自己調，複製參數傳回鎖定。",
+  "sha256": "3d44d5fa04d90925d4942d65c4ee813b00559b287c138efee353d5d9cbb672a1",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi102.apk.b64",
+  "versionCode": 102,
+  "versionName": "小蔡導航V1.4"
 }
