@@ -1,7 +1,7 @@
 {
-  "notes": "V4.2：TDX金鑰改存手機原生保存不會消失；未設定目的地未開始導航時不播測速警示音與指示音。引擎邏輯順暢公車廣播辨識同步。Android最後安裝確認要你自己點。",
-  "sha256": "479030d1a53058863ae8e7a75cea781950b9f4b1951855f4406fa756299d1981",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi130.apk.b64",
-  "versionCode": 130,
-  "versionName": "小蔡導航V4.2"
+  "notes": "V4.3：退出介面刪除下面多餘的關閉選項，只留取消／關閉。引擎邏輯順暢公車廣播辨識同步回歸。Android最後安裝確認要你自己點。",
+  "sha256": "95ec6e636e82335f283acfb23048cb0eacd83e72ba7d0579cb747778c653e666",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi131.apk.b64",
+  "versionCode": 131,
+  "versionName": "小蔡導航V4.3"
 }

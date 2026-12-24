@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V2.4：TDX金鑰改存手機原生保存不會消失；未設定目的地未開始導航時不播測速警示音與指示音。引擎邏輯順暢公車廣播辨識同步。Android最後安裝確認要你自己點。",
-  "sha256": "4c9e062aca3d4e0577761e3a1516140989f8fd49bdb61b1bbfdc4bb0c0f390df",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla15.apk.b64",
-  "versionCode": 15,
-  "versionName": "小蔡導航Valhalla版V2.4"
+  "notes": "Valhalla版 V2.5：退出介面刪除下面多餘的關閉選項，只留取消／關閉。引擎邏輯順暢公車廣播辨識同步回歸。Android最後安裝確認要你自己點。",
+  "sha256": "01fb514943dacb646b0efc3a21370ccb362a7d7ff9fabbd913445056cf239e44",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla16.apk.b64",
+  "versionCode": 16,
+  "versionName": "小蔡導航Valhalla版V2.5"
 }
