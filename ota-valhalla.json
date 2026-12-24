@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V2.1：按返回鍵先問「要離開小蔡導航嗎？」按離開才退出；新增 Google Maps 式時間軸（抽屜🗓️）：地點／路線／停留依日期查看、地圖顯示，資料只存手機，隱私開關可關、可刪單日或全部，匯出備份選你的 Drive 或 GitHub 私人倉庫（需自己授權，不要公開）。Android最後安裝確認要你自己點。",
-  "sha256": "db585e8b7806cbb4c197d25332abe59e57a7d359eeba1f4f5b812fda1e85dc8b",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla12.apk.b64",
-  "versionCode": 12,
-  "versionName": "小蔡導航Valhalla版V2.1"
+  "notes": "Valhalla版 V2.2：退出詢問改「要關閉小蔡導航嗎？」按鈕「關閉」；抽屜拿掉沿途搜尋（地圖沿途鍵保留）；時間軸取消帳號，只存手機不需帳號。同步優化：引擎相同路線請求合併、公車切換方案即時到站跟著更新且逾時有提示、時間軸取樣節流、廣播回前景立即重連、語音辨識去掉「導航到」等口頭詞。Android最後安裝確認要你自己點。",
+  "sha256": "f571e5b281afe30aeac9ad1fdacd3f16703a2de99c3a10a7eb55069d0199853e",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla13.apk.b64",
+  "versionCode": 13,
+  "versionName": "小蔡導航Valhalla版V2.2"
 }
