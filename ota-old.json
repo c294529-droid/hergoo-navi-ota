@@ -1,7 +1,7 @@
 {
-  "notes": "V3.3：救援修規劃失敗＋導航中新增停靠/變更目的地＋齒輪右邊沿途搜尋。Android最後安裝確認要你自己點。",
-  "sha256": "4eafa85d9188dcc7464b2e324bdfa323fc9c94df7ecc025cf3c1639a264ca7b5",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi121.apk.b64",
-  "versionCode": 121,
-  "versionName": "小蔡導航V3.3"
+  "notes": "V3.4：沿途搜尋整合新增停靠／變更目的地（齒輪右邊新圖示，點開直接輸入地址選點或沿途找店家），底欄取消停靠／變更鈕更清爽；新增點輸入欄固定最上層不被導航橫幅遮擋、字放大看得清；大眾運輸站牌路線與沿途搜尋加快取、少等網路。Android最後安裝確認要你自己點。",
+  "sha256": "f40cc02cabdd77dd1e00fb95bc7ca47b2aca32fa11229bfd5a44b4d2d0b5e5af",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi122.apk.b64",
+  "versionCode": 122,
+  "versionName": "小蔡導航V3.4"
 }
