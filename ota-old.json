@@ -1,7 +1,7 @@
 {
-  "notes": "V2.9：OTA 自動跳系統通知（開 App／背景每 3 小時檢查到新版跳通知，點通知自動下載驗證跳安裝確認；導航／懸浮中只下載不打擾，結束導航才通知；通知權限未開會引導開啟）。Android 最後安裝確認要你自己點，不能靜默安裝。",
-  "sha256": "3e9445287f350dd271f4240c6da7cfea45c8f6b20c5e8729d2218018e3305ac0",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi117.apk.b64",
-  "versionCode": 117,
-  "versionName": "小蔡導航V2.9"
+  "notes": "V3.0：大眾運輸詳細規劃（公車／捷運／輕軌／台鐵／高鐵直達與一次轉乘，每段步行、上下車站、搭幾站、候車／車程、轉乘步行、總時間條列，點任一段看該段地圖；台鐵附官方首末班，票價／首末班／無障礙無真資料明說不編造，填 TDX 金鑰可查公車即時到站）；紅綠燈倒計改整秒對齊精準跳秒、畫面只留燈號＋秒數（仍為模擬推估，TDX 無即時燈號資料，以現場為準）。Android 最後安裝確認要你自己點，不能靜默安裝。",
+  "sha256": "951692bc6fdfdc98d83c9ff4d3e6d365b4495dd8d914845e5f53e1e2993e93da",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi118.apk.b64",
+  "versionCode": 118,
+  "versionName": "小蔡導航V3.0"
 }

@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V1.1：OTA 自動跳系統通知（開 App／背景每 3 小時檢查到新版跳通知，點通知自動下載驗證跳安裝確認；導航／懸浮中只下載不打擾，結束導航才通知；通知權限未開會引導開啟），獨立 OTA 清單不跟正式版混，App 圖示右下角加金色 V。Android 最後安裝確認要你自己點，不能靜默安裝。",
-  "sha256": "954ac97c2a96ceeb77ac4d8282ed4cfca013c73d5befdba95e8e5f280fc07148",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla2.apk.b64",
-  "versionCode": 2,
-  "versionName": "小蔡導航Valhalla版V1.1"
+  "notes": "Valhalla版 V1.2：大眾運輸詳細規劃（公車／捷運／輕軌／台鐵／高鐵直達與一次轉乘，每段步行、上下車站、搭幾站、候車／車程、轉乘步行、總時間條列，點任一段看該段地圖；台鐵附官方首末班，票價／首末班／無障礙無真資料明說不編造，填 TDX 金鑰可查公車即時到站）；紅綠燈倒計改整秒對齊精準跳秒、畫面只留燈號＋秒數（仍為模擬推估，TDX 無即時燈號資料，以現場為準），獨立 OTA 清單不跟正式版混。Android 最後安裝確認要你自己點，不能靜默安裝。",
+  "sha256": "ce385caec57401383f5a653413e83f24a3ac2f28e2a0988a698c3c75fe882d1e",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla3.apk.b64",
+  "versionCode": 3,
+  "versionName": "小蔡導航Valhalla版V1.2"
 }
