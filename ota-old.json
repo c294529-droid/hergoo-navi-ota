@@ -1,7 +1,7 @@
 {
-  "notes": "V4.1：引擎正式版 Valhalla 備援與 Valhalla 版拉齊（航向約束不迴頭、出口資訊、轉彎代碼修正），多段路線轉彎點位置修正；公車轉乘兩段都查即時到站、同名對向站不再抓錯時間、快到站顯示即將到站；停車時測速圖示不重複重算更順；廣播連結全被標死時恢復最佳順序；語音地址中文數字自動轉數字（大墩十二街八百七十一號→12街871號）。Android最後安裝確認要你自己點。",
-  "sha256": "ef07c8c3acfbf0215f807e5eaaddc610746aad237345b95aa161543c48c44fb3",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi129.apk.b64",
-  "versionCode": 129,
-  "versionName": "小蔡導航V4.1"
+  "notes": "V4.2：TDX金鑰改存手機原生保存不會消失；未設定目的地未開始導航時不播測速警示音與指示音。引擎邏輯順暢公車廣播辨識同步。Android最後安裝確認要你自己點。",
+  "sha256": "479030d1a53058863ae8e7a75cea781950b9f4b1951855f4406fa756299d1981",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi130.apk.b64",
+  "versionCode": 130,
+  "versionName": "小蔡導航V4.2"
 }
