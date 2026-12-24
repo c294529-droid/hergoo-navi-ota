@@ -1,7 +1,7 @@
 {
-  "notes": "V3.2：真救援修規劃失敗（誤刪導航核心函式已還原，汽車/機車/步行/大眾規劃恢復）。Android最後安裝確認要你自己點。",
-  "sha256": "abccd0ca6a9012c16ff483b89da531d580c36226baefbdcf185c6ffc1491942f",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi120.apk.b64",
-  "versionCode": 120,
-  "versionName": "小蔡導航V3.2"
+  "notes": "V3.3：救援修規劃失敗＋導航中新增停靠/變更目的地＋齒輪右邊沿途搜尋。Android最後安裝確認要你自己點。",
+  "sha256": "4eafa85d9188dcc7464b2e324bdfa323fc9c94df7ecc025cf3c1639a264ca7b5",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi121.apk.b64",
+  "versionCode": 121,
+  "versionName": "小蔡導航V3.3"
 }
