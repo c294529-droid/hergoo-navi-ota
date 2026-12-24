@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V1.3：救援修規劃失敗（Overpass備援主機失效換活主機、雙引擎快速備援、大眾運輸不空白）。Android最後安裝確認要你自己點。",
-  "sha256": "d0ad393f5b3cb3aa1b2eea94d781af9feb4b493236cf3f13422b35a8df1e1119",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla4.apk.b64",
-  "versionCode": 4,
-  "versionName": "小蔡導航Valhalla版V1.3"
+  "notes": "Valhalla版 V1.4：真救援修規劃失敗（誤刪導航核心函式已還原，汽車/機車/步行/大眾規劃恢復）。Android最後安裝確認要你自己點。",
+  "sha256": "1bdb11fe77f670787449d9d5959a1dbdbbef6b030b77b4561367e8db68313689",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla5.apk.b64",
+  "versionCode": 5,
+  "versionName": "小蔡導航Valhalla版V1.4"
 }

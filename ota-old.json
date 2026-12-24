@@ -1,7 +1,7 @@
 {
-  "notes": "V3.1：救援修規劃失敗（Overpass備援主機失效換活主機、雙引擎快速備援、大眾運輸不空白）。Android最後安裝確認要你自己點。",
-  "sha256": "a62e4a82597aae1351b5c0375eec1b6ad3fb67eaec37fd6e6118769f9267418e",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi119.apk.b64",
-  "versionCode": 119,
-  "versionName": "小蔡導航V3.1"
+  "notes": "V3.2：真救援修規劃失敗（誤刪導航核心函式已還原，汽車/機車/步行/大眾規劃恢復）。Android最後安裝確認要你自己點。",
+  "sha256": "abccd0ca6a9012c16ff483b89da531d580c36226baefbdcf185c6ffc1491942f",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi120.apk.b64",
+  "versionCode": 120,
+  "versionName": "小蔡導航V3.2"
 }
