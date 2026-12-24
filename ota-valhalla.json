@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V2.5：退出介面刪除下面多餘的關閉選項，只留取消／關閉。引擎邏輯順暢公車廣播辨識同步回歸。Android最後安裝確認要你自己點。",
-  "sha256": "01fb514943dacb646b0efc3a21370ccb362a7d7ff9fabbd913445056cf239e44",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla16.apk.b64",
-  "versionCode": 16,
-  "versionName": "小蔡導航Valhalla版V2.5"
+  "notes": "Valhalla版 V2.6：沒設定位置沒開始導航完全靜音；語言文字簡化；男女聲下面小字拿掉。引擎邏輯順暢公車廣播辨識同步回歸。",
+  "sha256": "8b594d0e877f7aa180a64daa8e5aead1130f130b095f6bf6df7906efa38c35f7",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla17.apk.b64",
+  "versionCode": 17,
+  "versionName": "小蔡導航Valhalla版V2.6"
 }
