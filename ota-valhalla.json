@@ -1,0 +1,7 @@
+{
+  "notes": "Valhalla版 V1.1：OTA 自動跳系統通知（開 App／背景每 3 小時檢查到新版跳通知，點通知自動下載驗證跳安裝確認；導航／懸浮中只下載不打擾，結束導航才通知；通知權限未開會引導開啟），獨立 OTA 清單不跟正式版混，App 圖示右下角加金色 V。Android 最後安裝確認要你自己點，不能靜默安裝。",
+  "sha256": "954ac97c2a96ceeb77ac4d8282ed4cfca013c73d5befdba95e8e5f280fc07148",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla2.apk.b64",
+  "versionCode": 2,
+  "versionName": "小蔡導航Valhalla版V1.1"
+}

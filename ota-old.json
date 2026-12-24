@@ -1,7 +1,7 @@
 {
-  "notes": "V2.8：紅綠燈倒計移到導航小圖右邊並排、引擎熱路徑優化、定位錨點精準修正、地圖不亂轉（羅盤防抖）。",
-  "sha256": "cf88e3049d25e4c1d1e134e05b6b7c556a6a329a67c0f642a2c5eec35c3950f7",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi116.apk.b64",
-  "versionCode": 116,
-  "versionName": "小蔡導航V2.8"
+  "notes": "V2.9：OTA 自動跳系統通知（開 App／背景每 3 小時檢查到新版跳通知，點通知自動下載驗證跳安裝確認；導航／懸浮中只下載不打擾，結束導航才通知；通知權限未開會引導開啟）。Android 最後安裝確認要你自己點，不能靜默安裝。",
+  "sha256": "3e9445287f350dd271f4240c6da7cfea45c8f6b20c5e8729d2218018e3305ac0",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi117.apk.b64",
+  "versionCode": 117,
+  "versionName": "小蔡導航V2.9"
 }
