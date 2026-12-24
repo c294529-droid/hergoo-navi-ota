@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V1.6：沿途搜尋整合新增停靠／變更目的地（齒輪右邊新圖示，點開直接輸入地址選點或沿途找店家），底欄取消停靠／變更鈕更清爽；新增點輸入欄固定最上層不被導航橫幅遮擋、字放大看得清；大眾運輸站牌路線與沿途搜尋加快取、少等網路。Android最後安裝確認要你自己點。",
-  "sha256": "c964dab6eb62a20caa4d066261b769a49ca27dc057b184c9b8bec67addbacbc6",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla7.apk.b64",
-  "versionCode": 7,
-  "versionName": "小蔡導航Valhalla版V1.6"
+  "notes": "Valhalla版 V1.7：導航小圖新增迴轉圖面——要迴轉時小圖畫180度回頭箭頭並標「迴轉」，語音、文字、小圖三邊一致；十字路口小圖改直角轉彎（不再是弧形），五岔路口與交流道小圖一併複核。Android最後安裝確認要你自己點。",
+  "sha256": "78dfe46ae4ea4036a3ea91808aec370c4c0b42c8efff3f15308057af4e805002",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla8.apk.b64",
+  "versionCode": 8,
+  "versionName": "小蔡導航Valhalla版V1.7"
 }
