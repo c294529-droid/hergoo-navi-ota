@@ -1,7 +1,7 @@
 {
-  "notes": "V3.5：導航小圖新增迴轉圖面——要迴轉時小圖畫180度回頭箭頭並標「迴轉」，語音、文字、小圖三邊一致；十字路口小圖改直角轉彎（不再是弧形），五岔路口與交流道小圖一併複核。Android最後安裝確認要你自己點。",
-  "sha256": "80180c5153e08b6e2dae81b40d769312aacb8f2d377168bf83f3a48ae71ebf5e",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi123.apk.b64",
-  "versionCode": 123,
-  "versionName": "小蔡導航V3.5"
+  "notes": "V3.6：小圖只在接近路口顯示、線條貼合真實路口；修正固定測速與可能移動式測速警示（資料載入修復，1公里/500/200語音+警示音、60公尺嗶嗶、通過播報）；目的地說左右手邊；紅綠燈秒數整秒精準跳（模擬推估，畫面只留燈號+秒數）。Android最後安裝確認要你自己點。",
+  "sha256": "68d3506ad66254e0fbd51fccb93e3a13f57838771a28c26111dc56200836ef44",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi124.apk.b64",
+  "versionCode": 124,
+  "versionName": "小蔡導航V3.6"
 }
