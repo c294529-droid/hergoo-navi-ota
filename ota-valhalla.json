@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V1.2：大眾運輸詳細規劃（公車／捷運／輕軌／台鐵／高鐵直達與一次轉乘，每段步行、上下車站、搭幾站、候車／車程、轉乘步行、總時間條列，點任一段看該段地圖；台鐵附官方首末班，票價／首末班／無障礙無真資料明說不編造，填 TDX 金鑰可查公車即時到站）；紅綠燈倒計改整秒對齊精準跳秒、畫面只留燈號＋秒數（仍為模擬推估，TDX 無即時燈號資料，以現場為準），獨立 OTA 清單不跟正式版混。Android 最後安裝確認要你自己點，不能靜默安裝。",
-  "sha256": "ce385caec57401383f5a653413e83f24a3ac2f28e2a0988a698c3c75fe882d1e",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla3.apk.b64",
-  "versionCode": 3,
-  "versionName": "小蔡導航Valhalla版V1.2"
+  "notes": "Valhalla版 V1.3：救援修規劃失敗（Overpass備援主機失效換活主機、雙引擎快速備援、大眾運輸不空白）。Android最後安裝確認要你自己點。",
+  "sha256": "d0ad393f5b3cb3aa1b2eea94d781af9feb4b493236cf3f13422b35a8df1e1119",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla4.apk.b64",
+  "versionCode": 4,
+  "versionName": "小蔡導航Valhalla版V1.3"
 }
