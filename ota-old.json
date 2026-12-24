@@ -1,7 +1,7 @@
 {
-  "notes": "V4.0：退出詢問改「要關閉小蔡導航嗎？」按鈕「關閉」；抽屜拿掉沿途搜尋（地圖沿途鍵保留）；時間軸取消帳號，只存手機不需帳號。同步優化：引擎相同路線請求合併、公車切換方案即時到站跟著更新且逾時有提示、時間軸取樣節流、廣播回前景立即重連、語音辨識去掉「導航到」等口頭詞。Android最後安裝確認要你自己點。",
-  "sha256": "901efcf6750eb653409e5019885a75c7fe62dbd67206ad869c7b3af34b22dd04",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi128.apk.b64",
-  "versionCode": 128,
-  "versionName": "小蔡導航V4.0"
+  "notes": "V4.1：引擎正式版 Valhalla 備援與 Valhalla 版拉齊（航向約束不迴頭、出口資訊、轉彎代碼修正），多段路線轉彎點位置修正；公車轉乘兩段都查即時到站、同名對向站不再抓錯時間、快到站顯示即將到站；停車時測速圖示不重複重算更順；廣播連結全被標死時恢復最佳順序；語音地址中文數字自動轉數字（大墩十二街八百七十一號→12街871號）。Android最後安裝確認要你自己點。",
+  "sha256": "ef07c8c3acfbf0215f807e5eaaddc610746aad237345b95aa161543c48c44fb3",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi129.apk.b64",
+  "versionCode": 129,
+  "versionName": "小蔡導航V4.1"
 }
