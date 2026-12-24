@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V2.0：夜晚導航路線修好（亮藍路線清楚可見）；機車速克達小圖、步行人物小圖、大眾公車小圖依模式切換。Android最後安裝確認要你自己點。",
-  "sha256": "b6202139d1a4d77fb5e439fb4e5244f4916af4958854a3462691df203b4b4d23",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla11.apk.b64",
-  "versionCode": 11,
-  "versionName": "小蔡導航Valhalla版V2.0"
+  "notes": "Valhalla版 V2.1：按返回鍵先問「要離開小蔡導航嗎？」按離開才退出；新增 Google Maps 式時間軸（抽屜🗓️）：地點／路線／停留依日期查看、地圖顯示，資料只存手機，隱私開關可關、可刪單日或全部，匯出備份選你的 Drive 或 GitHub 私人倉庫（需自己授權，不要公開）。Android最後安裝確認要你自己點。",
+  "sha256": "db585e8b7806cbb4c197d25332abe59e57a7d359eeba1f4f5b812fda1e85dc8b",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla12.apk.b64",
+  "versionCode": 12,
+  "versionName": "小蔡導航Valhalla版V2.1"
 }

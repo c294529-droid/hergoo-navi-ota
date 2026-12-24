@@ -1,7 +1,7 @@
 {
-  "notes": "V3.8：夜晚導航路線修好（亮藍路線清楚可見）；機車速克達小圖、步行人物小圖、大眾公車小圖依模式切換。Android最後安裝確認要你自己點。",
-  "sha256": "a7882bf47aac6059932e82d041a778e8afbd3117a343a775cd9173813d0dc9f2",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi126.apk.b64",
-  "versionCode": 126,
-  "versionName": "小蔡導航V3.8"
+  "notes": "V3.9：按返回鍵先問「要離開小蔡導航嗎？」按離開才退出；新增 Google Maps 式時間軸（抽屜🗓️）：地點／路線／停留依日期查看、地圖顯示，資料只存手機，隱私開關可關、可刪單日或全部，匯出備份選你的 Drive 或 GitHub 私人倉庫（需自己授權，不要公開）。Android最後安裝確認要你自己點。",
+  "sha256": "8fdc1d8ff8fee49a68740b72c9746c7eef843b623b455b13d27c3a193e0499f3",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi127.apk.b64",
+  "versionCode": 127,
+  "versionName": "小蔡導航V3.9"
 }
