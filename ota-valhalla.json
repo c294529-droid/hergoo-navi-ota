@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V1.8：小圖只在接近路口顯示、線條貼合真實路口；修正固定測速與可能移動式測速警示（資料載入修復，1公里/500/200語音+警示音、60公尺嗶嗶、通過播報）；目的地說左右手邊；紅綠燈秒數整秒精準跳（模擬推估，畫面只留燈號+秒數）。Android最後安裝確認要你自己點。",
-  "sha256": "124d746fe0b686b5e347c87009ff83b293fa41ee5fbbd2171aba4f4ba258e0f4",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla9.apk.b64",
-  "versionCode": 9,
-  "versionName": "小蔡導航Valhalla版V1.8"
+  "notes": "Valhalla版 V1.9：等紅燈停車時地圖方向凍結不亂轉（起步自動恢復）；測速改500公尺、300公尺語音通知、100公尺嗶嗶、通過說已通過，只提醒順向（對向不報）；目的地左右手邊修好（不再說前方）；依手機地區語言自動切換介面與播報（繁簡英日韓，設定可手動改）。Android最後安裝確認要你自己點。",
+  "sha256": "e202437e9a1a2b02991a63c73e92456d7ca07ac14eb632a28ddef20656cf1359",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla10.apk.b64",
+  "versionCode": 10,
+  "versionName": "小蔡導航Valhalla版V1.9"
 }

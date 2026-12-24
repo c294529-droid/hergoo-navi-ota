@@ -1,7 +1,7 @@
 {
-  "notes": "V3.6：小圖只在接近路口顯示、線條貼合真實路口；修正固定測速與可能移動式測速警示（資料載入修復，1公里/500/200語音+警示音、60公尺嗶嗶、通過播報）；目的地說左右手邊；紅綠燈秒數整秒精準跳（模擬推估，畫面只留燈號+秒數）。Android最後安裝確認要你自己點。",
-  "sha256": "68d3506ad66254e0fbd51fccb93e3a13f57838771a28c26111dc56200836ef44",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi124.apk.b64",
-  "versionCode": 124,
-  "versionName": "小蔡導航V3.6"
+  "notes": "V3.7：等紅燈停車時地圖方向凍結不亂轉（起步自動恢復）；測速改500公尺、300公尺語音通知、100公尺嗶嗶、通過說已通過，只提醒順向（對向不報）；目的地左右手邊兩版一致；依手機地區語言自動切換介面與播報（繁簡英日韓，設定可手動改）。Android最後安裝確認要你自己點。",
+  "sha256": "523ea6cddd0516b45997bd96a582b63a73eeec004965a44bd08fb5ab9b8c4321",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi125.apk.b64",
+  "versionCode": 125,
+  "versionName": "小蔡導航V3.7"
 }
