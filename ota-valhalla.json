@@ -1,7 +1,7 @@
 {
- "notes": "V4.5：搜尋取消後第二波不佔線、取消停靠建議不跳回、平面路線不重打高架查詢、圖釘編號與清單一致、舊限速不殘留、測速播報不遲到、大眾行程不整段重播、FM假連結不排第一、音樂上一首/續播修正、OTA已下載重啟還在。",
- "sha256": "c56a8f5c407a9d33426142cba797720ad925002a5a313f95be968910d6f42c3d",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla36.apk.b64",
- "versionCode": 36,
- "versionName": "小蔡導航Valhalla版V4.5"
+ "notes": "V4.6：隧道出來進度不凍結、共用請求取消不誤殺、步行第三備援；公車交管不報對向、環狀路線可搭、FM音量不鎖15%、音樂選歌/快取修正；語音五候選挑地址、台中火車站認外縣市；區間跳過入口也啟動、超速計時不跨趟、抵達警示不尾播；金鑰不被舊值蓋、OTA重按不卡、返回鍵冷啟動可退。",
+ "sha256": "19eb22361294e811a3bff6bb13de431d566932e591a835fc2e35366ee4ed914a",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla37.apk.b64",
+ "versionCode": 37,
+ "versionName": "小蔡導航Valhalla版V4.6"
 }
