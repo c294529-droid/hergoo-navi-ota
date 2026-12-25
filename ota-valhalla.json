@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V3.3：房子右邊新增🎵音樂：搜尋歌曲歌手、台灣排行榜、收藏歌單、播放暫停上下首隨機循環、關面板變迷你播放列背景續播、導航播報自動壓低音量；YouTube官方嵌入播放，介面無廣告（影片內廣告依YouTube）；地址店名搜尋優化（門牌精確優先、就近排序、即時建議更快）。",
-  "sha256": "1831c062700dd3079b0a555dc9acd1283d6029d7a8078f4251ca116488cf89aa",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla24.apk.b64",
-  "versionCode": 24,
-  "versionName": "小蔡導航Valhalla版V3.3"
+  "notes": "Valhalla版 V3.4：導航與提醒聲音只留女聲／男聲；🎵音樂搜尋修復：打歌名歌手即時出結果、點歌直接在介面內播放（YouTube官方嵌入），排行榜收藏上下首隨機循環保留，搜尋失敗自動換備援來源。",
+  "sha256": "b4cb60ca5f18d8d10893e3fabfdb77ae673073f9fff599fe459d8a73cccd3cf0",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla25.apk.b64",
+  "versionCode": 25,
+  "versionName": "小蔡導航Valhalla版V3.4"
 }

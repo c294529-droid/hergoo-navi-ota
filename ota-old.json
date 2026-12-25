@@ -1,7 +1,7 @@
 {
-  "notes": "V5.1：房子右邊新增🎵音樂：搜尋歌曲歌手、台灣排行榜、收藏歌單、播放暫停上下首隨機循環、關面板變迷你播放列背景續播、導航播報自動壓低音量；YouTube官方嵌入播放，介面無廣告（影片內廣告依YouTube）；地址店名搜尋優化（門牌精確優先、就近排序、即時建議更快）。",
-  "sha256": "47d09bdf985b1c7938d880926545d99e20079d0c27ee7ae43cd4c9fa7dce0887",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi139.apk.b64",
-  "versionCode": 139,
-  "versionName": "小蔡導航V5.1"
+  "notes": "V5.2：導航與提醒聲音只留女聲／男聲；🎵音樂搜尋修復：打歌名歌手即時出結果、點歌直接在介面內播放（YouTube官方嵌入），排行榜收藏上下首隨機循環保留，搜尋失敗自動換備援來源。",
+  "sha256": "0327ff2c1ec8495cffa51f362e50432f719aea60206b2033d12e979fc97a9462",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi140.apk.b64",
+  "versionCode": 140,
+  "versionName": "小蔡導航V5.2"
 }
