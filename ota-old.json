@@ -1,7 +1,7 @@
 {
- "notes": "V6.2：隧道粗定位測速事故不漏報、區間測速配對修正、沿途不列已通過、推估限速不亂喊、公車ETA不截斷、FM死連結不排第一停FM音量還原、音樂不跳歌、語音跟語言、OTA重新驗證。",
- "sha256": "b7a38129f66abd9a168890692d62d8a57ad17d52782cc52b42f1f7d84de5cd6c",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi150.apk.b64",
- "versionCode": 150,
- "versionName": "小蔡導航V6.2"
+ "notes": "V6.3：搜尋取消後第二波不佔線、取消停靠建議不跳回、平面路線不重打高架查詢、圖釘編號與清單一致、舊限速不殘留、測速播報不遲到、大眾行程不整段重播、FM假連結不排第一、音樂上一首/續播修正、OTA已下載重啟還在。",
+ "sha256": "9ed06c27f394fa1600c4f45515c0f9db5ea57742f4f90b892b8e8df5ddffba5a",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi151.apk.b64",
+ "versionCode": 151,
+ "versionName": "小蔡導航V6.3"
 }

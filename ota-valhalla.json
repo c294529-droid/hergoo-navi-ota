@@ -1,7 +1,7 @@
 {
- "notes": "V4.4：隧道粗定位測速事故不漏報、區間測速配對修正、沿途不列已通過、推估限速不亂喊、公車ETA不截斷、FM死連結不排第一停FM音量還原、音樂不跳歌、語音跟語言、OTA重新驗證。",
- "sha256": "e5f8ff914756c6cc90b506fb3ac1426437383f837f8da72f4d6004fa760ffdc0",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla35.apk.b64",
- "versionCode": 35,
- "versionName": "小蔡導航Valhalla版V4.4"
+ "notes": "V4.5：搜尋取消後第二波不佔線、取消停靠建議不跳回、平面路線不重打高架查詢、圖釘編號與清單一致、舊限速不殘留、測速播報不遲到、大眾行程不整段重播、FM假連結不排第一、音樂上一首/續播修正、OTA已下載重啟還在。",
+ "sha256": "c56a8f5c407a9d33426142cba797720ad925002a5a313f95be968910d6f42c3d",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla36.apk.b64",
+ "versionCode": 36,
+ "versionName": "小蔡導航Valhalla版V4.5"
 }
