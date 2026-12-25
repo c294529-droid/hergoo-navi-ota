@@ -1,7 +1,7 @@
 {
-  "notes": "V4.6：機車避高速不誤切更快路線、相鄰測速事故不漏報、語音口語辨識加強、公車轉乘規劃不卡、廣播回前景不亂重連。引擎邏輯順暢同步優化。",
-  "sha256": "572b477961b1ea720d05affc6e0fc66b7cced885ab84139401e4380fbfc8b178",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi134.apk.b64",
-  "versionCode": 134,
-  "versionName": "小蔡導航V4.6"
+  "notes": "V4.7：路況只留色標、車速限速放大、限速移左上、交流道提早1公里通知、改道順行進方向不硬迴轉、視角點一下直接切換。引擎邏輯順暢公車廣播辨識同步優化。",
+  "sha256": "58b435b30f7fd18b0afcb12e84a063054481c35334a9cf8a94f3b6eafdcf0648",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi135.apk.b64",
+  "versionCode": 135,
+  "versionName": "小蔡導航V4.7"
 }

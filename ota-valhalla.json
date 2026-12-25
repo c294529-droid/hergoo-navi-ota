@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V2.8：機車避高速不誤切更快路線、相鄰測速事故不漏報、語音口語辨識加強、公車轉乘規劃不卡、廣播回前景不亂重連。引擎邏輯順暢同步優化。",
-  "sha256": "231ab8d8b73201d380e448f45430eaf9f6d5e518f4c0ac5a9119b1c1251922d3",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla19.apk.b64",
-  "versionCode": 19,
-  "versionName": "小蔡導航Valhalla版V2.8"
+  "notes": "Valhalla版 V2.9：路況只留色標、車速限速放大、限速移左上、交流道提早1公里通知、改道順行進方向不硬迴轉、視角點一下直接切換。引擎邏輯順暢公車廣播辨識同步優化。",
+  "sha256": "8a330d2d7d322f5c8fa5c9648dd0b4b5715252c63cab2236a91f9f496e84c7ad",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla20.apk.b64",
+  "versionCode": 20,
+  "versionName": "小蔡導航Valhalla版V2.9"
 }
