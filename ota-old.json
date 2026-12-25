@@ -1,7 +1,7 @@
 {
-  "notes": "V5.0：新增搞笑男聲、搞笑女聲（國語無厘頭，設定導航／提醒聲音可選可試聽；指示先講清楚、笑話只加尾巴，測速警示嚴肅不搞笑，其他語言不硬套國語笑話）。",
-  "sha256": "afa7e2cb1df5d29ed4fc651812d31008445a5819648ef9803dc6b104bd7cbb14",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi138.apk.b64",
-  "versionCode": 138,
-  "versionName": "小蔡導航V5.0"
+  "notes": "V5.1：房子右邊新增🎵音樂：搜尋歌曲歌手、台灣排行榜、收藏歌單、播放暫停上下首隨機循環、關面板變迷你播放列背景續播、導航播報自動壓低音量；YouTube官方嵌入播放，介面無廣告（影片內廣告依YouTube）；地址店名搜尋優化（門牌精確優先、就近排序、即時建議更快）。",
+  "sha256": "47d09bdf985b1c7938d880926545d99e20079d0c27ee7ae43cd4c9fa7dce0887",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi139.apk.b64",
+  "versionCode": 139,
+  "versionName": "小蔡導航V5.1"
 }
