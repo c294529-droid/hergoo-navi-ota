@@ -1,7 +1,7 @@
 {
-  "notes": "V5.4：🎵完整音樂：發現音樂、排行榜、最新、華語台語粵語日韓西洋、熱門歌手、搜尋歌曲歌手專輯、我的歌單建立編輯多選排序、收藏、最近播放、定時關閉、全屏/迷你播放器，點歌直接播介面無廣告。",
-  "sha256": "9e5b3f42bb2a66775f546e2614bf0afd2f4ccfec26514448cbf525f03622b312",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi142.apk.b64",
-  "versionCode": 142,
-  "versionName": "小蔡導航V5.4"
+  "notes": "V5.5：🎵音樂介面重做：乾淨直覺，一行搜尋＋發現/排行榜/分類/歌單/收藏分頁，清單捲動，播放時底部迷你列，點迷你列展開播放器。",
+  "sha256": "b168b407e6a69c4132dc9493e1fef7bfccb24e6479bc2540a19fcf58b51b8684",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi143.apk.b64",
+  "versionCode": 143,
+  "versionName": "小蔡導航V5.5"
 }
