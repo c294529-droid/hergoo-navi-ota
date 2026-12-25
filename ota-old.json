@@ -1,7 +1,7 @@
 {
-  "notes": "V6.0：GPS 冷啟動關閉、之後開啟自動恢復定位，不用重啟；退出 App 還原系統音量與音訊焦點；語音引擎語言切換後播報佇列不再卡住、廣播音量正確還原；來電結束廣播不蓋過導航語音；退出後遲到定位/衛星回呼不再閃退。引擎邏輯順暢公車廣播辨識同步優化。",
-  "sha256": "46daf9cd70e25839519adcf1de09d9600950c234c677cc7fb6ab353a02ee3b56",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi148.apk.b64",
-  "versionCode": 148,
-  "versionName": "小蔡導航V6.0"
+  "notes": "V6.1：音樂拿掉封面圖只顯示歌名、歌曲列表保留；引擎邏輯網路公車廣播辨識同步優化。",
+  "sha256": "4102cd5b7e88949171ce0a68777d2673b5df3fc3a006a17c568b792a67304623",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi149.apk.b64",
+  "versionCode": 149,
+  "versionName": "小蔡導航V6.1"
 }

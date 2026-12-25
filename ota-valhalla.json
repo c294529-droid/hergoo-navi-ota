@@ -1,7 +1,7 @@
 {
-  "notes": "V4.2：GPS 冷啟動關閉、之後開啟自動恢復定位，不用重啟；退出 App 還原系統音量與音訊焦點；語音引擎語言切換後播報佇列不再卡住、廣播音量正確還原；來電結束廣播不蓋過導航語音；退出後遲到定位/衛星回呼不再閃退。引擎邏輯順暢公車廣播辨識同步優化。",
-  "sha256": "8a5776fe4e796ed931d40403f761bd84851c6d9cd330c9b0e8f98f661c627d8f",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla33.apk.b64",
-  "versionCode": 33,
-  "versionName": "小蔡導航Valhalla版V4.2"
+  "notes": "V4.3：音樂拿掉封面圖只顯示歌名、歌曲列表保留；引擎邏輯網路公車廣播辨識同步優化。",
+  "sha256": "a28591a6729d1afdfa1093833cb691e1f67742a000d0f13c5be93ecd40056ba9",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla34.apk.b64",
+  "versionCode": 34,
+  "versionName": "小蔡導航Valhalla版V4.3"
 }
