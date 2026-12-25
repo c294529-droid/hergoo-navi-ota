@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V3.1：警示橫幅與提示訊息恢復顯示（測速500/300/100與已通過看得到）、返回鍵歸位不殘留、區間測速結束不殘留、相鄰測速事故不漏報、更快路線不被舊規劃覆蓋、無航向不假設朝北、公車候選去重擴大、台鐵末班已過明說、廣播探測不被自己取消、語音之幾號辨識。",
-  "sha256": "234b4cc351417e951208db3130d967f22d7e8054096b357e609c3a3f27868618",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla22.apk.b64",
-  "versionCode": 22,
-  "versionName": "小蔡導航Valhalla版V3.1"
+  "notes": "Valhalla版 V3.2：新增搞笑男聲、搞笑女聲（國語無厘頭，設定導航／提醒聲音可選可試聽；指示先講清楚、笑話只加尾巴，測速警示嚴肅不搞笑，其他語言不硬套國語笑話）。",
+  "sha256": "bf75f728597f5a8c3950f96917c603433da8544f8b77b87f4242114059e3a726",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla23.apk.b64",
+  "versionCode": 23,
+  "versionName": "小蔡導航Valhalla版V3.2"
 }

@@ -1,7 +1,7 @@
 {
-  "notes": "V4.9：警示橫幅與提示訊息恢復顯示（測速500/300/100與已通過看得到）、返回鍵歸位不殘留、區間測速結束不殘留、相鄰測速事故不漏報、更快路線不被舊規劃覆蓋、無航向不假設朝北、公車候選去重擴大、台鐵末班已過明說、廣播探測不被自己取消、語音之幾號辨識。",
-  "sha256": "82663a34c3c777d358bc5f574a9fe5600bec59360804fe44b2ad3eb6d4cbb994",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi137.apk.b64",
-  "versionCode": 137,
-  "versionName": "小蔡導航V4.9"
+  "notes": "V5.0：新增搞笑男聲、搞笑女聲（國語無厘頭，設定導航／提醒聲音可選可試聽；指示先講清楚、笑話只加尾巴，測速警示嚴肅不搞笑，其他語言不硬套國語笑話）。",
+  "sha256": "afa7e2cb1df5d29ed4fc651812d31008445a5819648ef9803dc6b104bd7cbb14",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi138.apk.b64",
+  "versionCode": 138,
+  "versionName": "小蔡導航V5.0"
 }
