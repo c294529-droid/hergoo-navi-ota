@@ -1,7 +1,7 @@
 {
-  "notes": "V4.3：音樂拿掉封面圖只顯示歌名、歌曲列表保留；引擎邏輯網路公車廣播辨識同步優化。",
-  "sha256": "a28591a6729d1afdfa1093833cb691e1f67742a000d0f13c5be93ecd40056ba9",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla34.apk.b64",
-  "versionCode": 34,
-  "versionName": "小蔡導航Valhalla版V4.3"
+ "notes": "V4.4：隧道粗定位測速事故不漏報、區間測速配對修正、沿途不列已通過、推估限速不亂喊、公車ETA不截斷、FM死連結不排第一停FM音量還原、音樂不跳歌、語音跟語言、OTA重新驗證。",
+ "sha256": "e5f8ff914756c6cc90b506fb3ac1426437383f837f8da72f4d6004fa760ffdc0",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla35.apk.b64",
+ "versionCode": 35,
+ "versionName": "小蔡導航Valhalla版V4.4"
 }

@@ -1,7 +1,7 @@
 {
-  "notes": "V6.1：音樂拿掉封面圖只顯示歌名、歌曲列表保留；引擎邏輯網路公車廣播辨識同步優化。",
-  "sha256": "4102cd5b7e88949171ce0a68777d2673b5df3fc3a006a17c568b792a67304623",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi149.apk.b64",
-  "versionCode": 149,
-  "versionName": "小蔡導航V6.1"
+ "notes": "V6.2：隧道粗定位測速事故不漏報、區間測速配對修正、沿途不列已通過、推估限速不亂喊、公車ETA不截斷、FM死連結不排第一停FM音量還原、音樂不跳歌、語音跟語言、OTA重新驗證。",
+ "sha256": "b7a38129f66abd9a168890692d62d8a57ad17d52782cc52b42f1f7d84de5cd6c",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi150.apk.b64",
+ "versionCode": 150,
+ "versionName": "小蔡導航V6.2"
 }
