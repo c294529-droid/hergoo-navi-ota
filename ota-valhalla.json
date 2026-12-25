@@ -1,7 +1,7 @@
 {
-  "notes": "V3.9：測速只順向補北上/南下寫法、塞車不誤報對向；限速改正在開的那條路；園區路地址不再認錯門牌；音樂排行榜不洗掉歌單、切廣播不雙聲道；公車到站臺/台站名都查得到；語音口語前綴清得掉。引擎邏輯順暢公車廣播辨識同步優化。",
-  "sha256": "35329f96db1b9687b70f63c3431bba36a08b1adaef8c2e8aa185eb282b8cb9ea",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla30.apk.b64",
-  "versionCode": 30,
-  "versionName": "小蔡導航Valhalla版V3.9"
+  "notes": "V4.0：音樂不用YouTube影片畫面，只播音樂聲音＋封面；最下控制列刪除，要換歌點音樂圖示。引擎邏輯順暢公車廣播辨識同步檢查。",
+  "sha256": "9d9fa2f7430ff797550eb1a6871c818896133cec30988d5e1437335d103fbdd7",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla31.apk.b64",
+  "versionCode": 31,
+  "versionName": "小蔡導航Valhalla版V4.0"
 }

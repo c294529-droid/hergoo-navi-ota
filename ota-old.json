@@ -1,7 +1,7 @@
 {
-  "notes": "V5.7：測速只順向補北上/南下寫法、塞車不誤報對向；限速改正在開的那條路；園區路地址不再認錯門牌；音樂排行榜不洗掉歌單、切廣播不雙聲道；公車到站臺/台站名都查得到；語音口語前綴清得掉。引擎邏輯順暢公車廣播辨識同步優化。",
-  "sha256": "d279eec30ee40f9d3f3b0b42a66e5e190f7e7339d78815bf2b40762e6761ab62",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi145.apk.b64",
-  "versionCode": 145,
-  "versionName": "小蔡導航V5.7"
+  "notes": "V5.8：音樂不用YouTube影片畫面，只播音樂聲音＋封面；最下控制列刪除，要換歌點音樂圖示。引擎邏輯順暢公車廣播辨識同步檢查。",
+  "sha256": "f0e7635285739d6295a7c64cc6e90fa3b85b4bf0b5300a331f6109283d81b0de",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi146.apk.b64",
+  "versionCode": 146,
+  "versionName": "小蔡導航V5.8"
 }
