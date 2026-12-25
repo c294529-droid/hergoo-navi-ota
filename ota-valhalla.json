@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V3.0：返回鍵三段：地圖移動或放大時第一次歸位、第二次解除導航、第三次詢問退出；已歸位時第一次直接解除。引擎邏輯順暢公車廣播辨識同步優化。",
-  "sha256": "8255c0752c58cefda7e085fe7d3e0082a57a01542ed4dad32e3c7bbd3a1ff8ec",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla21.apk.b64",
-  "versionCode": 21,
-  "versionName": "小蔡導航Valhalla版V3.0"
+  "notes": "Valhalla版 V3.1：警示橫幅與提示訊息恢復顯示（測速500/300/100與已通過看得到）、返回鍵歸位不殘留、區間測速結束不殘留、相鄰測速事故不漏報、更快路線不被舊規劃覆蓋、無航向不假設朝北、公車候選去重擴大、台鐵末班已過明說、廣播探測不被自己取消、語音之幾號辨識。",
+  "sha256": "234b4cc351417e951208db3130d967f22d7e8054096b357e609c3a3f27868618",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla22.apk.b64",
+  "versionCode": 22,
+  "versionName": "小蔡導航Valhalla版V3.1"
 }
