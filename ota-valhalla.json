@@ -1,7 +1,7 @@
 {
-  "notes": "V4.0：音樂不用YouTube影片畫面，只播音樂聲音＋封面；最下控制列刪除，要換歌點音樂圖示。引擎邏輯順暢公車廣播辨識同步檢查。",
-  "sha256": "9d9fa2f7430ff797550eb1a6871c818896133cec30988d5e1437335d103fbdd7",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla31.apk.b64",
-  "versionCode": 31,
-  "versionName": "小蔡導航Valhalla版V4.0"
+  "notes": "V4.1：音樂面板加上一首/暫停/下一首，底部控制列維持刪除、只播聲音；導航邏輯網路公車引擎順暢廣播辨識逐項優化。",
+  "sha256": "c20606159c1acb965f898b691c24a61909f43aca914841e70233d9dd9f073dd1",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla32.apk.b64",
+  "versionCode": 32,
+  "versionName": "小蔡導航Valhalla版V4.1"
 }
