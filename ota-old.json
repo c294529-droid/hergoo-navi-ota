@@ -1,7 +1,7 @@
 {
-  "notes": "V5.5：🎵音樂介面重做：乾淨直覺，一行搜尋＋發現/排行榜/分類/歌單/收藏分頁，清單捲動，播放時底部迷你列，點迷你列展開播放器。",
-  "sha256": "b168b407e6a69c4132dc9493e1fef7bfccb24e6479bc2540a19fcf58b51b8684",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi143.apk.b64",
-  "versionCode": 143,
-  "versionName": "小蔡導航V5.5"
+  "notes": "V5.6：大眾開始鍵修好（步行至上車站）、停止導航清停靠點、區間測速塞車慢進也啟動、音樂切分頁不中斷播放/歌單不被搜尋覆寫、廣播通話中不亂響、語音冷啟動不漏播。引擎邏輯順暢公車廣播辨識同步優化。",
+  "sha256": "26ff7d6e74166eac52e76e154a93c8287b34f1c838d55f31bed34f48803b16d1",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi144.apk.b64",
+  "versionCode": 144,
+  "versionName": "小蔡導航V5.6"
 }

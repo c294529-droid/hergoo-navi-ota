@@ -1,7 +1,7 @@
 {
-  "notes": "V3.7：🎵音樂介面重做：乾淨直覺，一行搜尋＋發現/排行榜/分類/歌單/收藏分頁，清單捲動，播放時底部迷你列，點迷你列展開播放器。",
-  "sha256": "f643eb201114433aa9a29a2cc944b2a0dc118e7fc4ca65e3f1cb3601c2e46ae9",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla28.apk.b64",
-  "versionCode": 28,
-  "versionName": "小蔡導航Valhalla版V3.7"
+  "notes": "V3.8：大眾開始鍵修好（步行至上車站）、停止導航清停靠點、區間測速塞車慢進也啟動、音樂切分頁不中斷播放/歌單不被搜尋覆寫、廣播通話中不亂響、語音冷啟動不漏播。引擎邏輯順暢公車廣播辨識同步優化。",
+  "sha256": "9a4b82aeeb248aa9140ca79a745a712f0e2be9550aa2efa394b8caa0d89c84d8",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla29.apk.b64",
+  "versionCode": 29,
+  "versionName": "小蔡導航Valhalla版V3.8"
 }
