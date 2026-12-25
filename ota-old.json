@@ -1,7 +1,7 @@
 {
-  "notes": "V4.5：依你指定取消時間軸，抽屜／設定／記錄全移除、舊紀錄清除。沒設定位置沒開始導航靜音維持；引擎邏輯順暢公車廣播辨識同步回歸。",
-  "sha256": "623915956c5499bd2ee8a6fa4fe87c898df76282828a0c770ca6b2ba909467a8",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi133.apk.b64",
-  "versionCode": 133,
-  "versionName": "小蔡導航V4.5"
+  "notes": "V4.6：機車避高速不誤切更快路線、相鄰測速事故不漏報、語音口語辨識加強、公車轉乘規劃不卡、廣播回前景不亂重連。引擎邏輯順暢同步優化。",
+  "sha256": "572b477961b1ea720d05affc6e0fc66b7cced885ab84139401e4380fbfc8b178",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi134.apk.b64",
+  "versionCode": 134,
+  "versionName": "小蔡導航V4.6"
 }

@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V2.7：依你指定取消時間軸，抽屜／設定／記錄全移除、舊紀錄清除。沒設定位置沒開始導航靜音維持；引擎邏輯順暢公車廣播辨識同步回歸。",
-  "sha256": "ea8c3a930029da698b472be3879955f2262c51bbc9204402ed4482caa729593e",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla18.apk.b64",
-  "versionCode": 18,
-  "versionName": "小蔡導航Valhalla版V2.7"
+  "notes": "Valhalla版 V2.8：機車避高速不誤切更快路線、相鄰測速事故不漏報、語音口語辨識加強、公車轉乘規劃不卡、廣播回前景不亂重連。引擎邏輯順暢同步優化。",
+  "sha256": "231ab8d8b73201d380e448f45430eaf9f6d5e518f4c0ac5a9119b1c1251922d3",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla19.apk.b64",
+  "versionCode": 19,
+  "versionName": "小蔡導航Valhalla版V2.8"
 }
