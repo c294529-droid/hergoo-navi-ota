@@ -1,7 +1,7 @@
 {
-  "notes": "V5.2：導航與提醒聲音只留女聲／男聲；🎵音樂搜尋修復：打歌名歌手即時出結果、點歌直接在介面內播放（YouTube官方嵌入），排行榜收藏上下首隨機循環保留，搜尋失敗自動換備援來源。",
-  "sha256": "0327ff2c1ec8495cffa51f362e50432f719aea60206b2033d12e979fc97a9462",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi140.apk.b64",
-  "versionCode": 140,
-  "versionName": "小蔡導航V5.2"
+  "notes": "V5.3：🎵音樂修復：搜尋競速秒出結果、打字即時建議、分類熱門、點歌直接播（修好手機上嵌入被擋播不了的問題），排行榜收藏上下首隨機循環，播報自動壓低音樂。",
+  "sha256": "05cb081ea3da246a51e8ee681358023e44aa88cfcaa4333ce84b09c3b320a179",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi141.apk.b64",
+  "versionCode": 141,
+  "versionName": "小蔡導航V5.3"
 }

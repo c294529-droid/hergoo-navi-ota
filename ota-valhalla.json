@@ -1,7 +1,7 @@
 {
-  "notes": "Valhalla版 V3.4：導航與提醒聲音只留女聲／男聲；🎵音樂搜尋修復：打歌名歌手即時出結果、點歌直接在介面內播放（YouTube官方嵌入），排行榜收藏上下首隨機循環保留，搜尋失敗自動換備援來源。",
-  "sha256": "b4cb60ca5f18d8d10893e3fabfdb77ae673073f9fff599fe459d8a73cccd3cf0",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla25.apk.b64",
-  "versionCode": 25,
-  "versionName": "小蔡導航Valhalla版V3.4"
+  "notes": "V3.5：🎵音樂修復：搜尋競速秒出結果、打字即時建議、分類熱門、點歌直接播（修好手機上嵌入被擋播不了的問題），排行榜收藏上下首隨機循環，播報自動壓低音樂。",
+  "sha256": "bfb4581d8b87f52c282bb9b843184a2e1e16a1d5506138f9f99ccf7c480004cd",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla26.apk.b64",
+  "versionCode": 26,
+  "versionName": "小蔡導航Valhalla版V3.5"
 }
