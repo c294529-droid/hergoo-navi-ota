@@ -1,7 +1,7 @@
 {
-  "notes": "V4.7：路況只留色標、車速限速放大、限速移左上、交流道提早1公里通知、改道順行進方向不硬迴轉、視角點一下直接切換。引擎邏輯順暢公車廣播辨識同步優化。",
-  "sha256": "58b435b30f7fd18b0afcb12e84a063054481c35334a9cf8a94f3b6eafdcf0648",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi135.apk.b64",
-  "versionCode": 135,
-  "versionName": "小蔡導航V4.7"
+  "notes": "V4.8：返回鍵三段：地圖移動或放大時第一次歸位、第二次解除導航、第三次詢問退出；已歸位時第一次直接解除。引擎邏輯順暢公車廣播辨識同步優化。",
+  "sha256": "61f13782313ddc22282b15e9b55e420e7d3fedb4c48afa6a6369f4b5feb2a95f",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi136.apk.b64",
+  "versionCode": 136,
+  "versionName": "小蔡導航V4.8"
 }
