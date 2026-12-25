@@ -1,7 +1,7 @@
 {
-  "notes": "V3.5：🎵音樂修復：搜尋競速秒出結果、打字即時建議、分類熱門、點歌直接播（修好手機上嵌入被擋播不了的問題），排行榜收藏上下首隨機循環，播報自動壓低音樂。",
-  "sha256": "bfb4581d8b87f52c282bb9b843184a2e1e16a1d5506138f9f99ccf7c480004cd",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla26.apk.b64",
-  "versionCode": 26,
-  "versionName": "小蔡導航Valhalla版V3.5"
+  "notes": "V3.6：🎵完整音樂：發現音樂、排行榜、最新、華語台語粵語日韓西洋、熱門歌手、搜尋歌曲歌手專輯、我的歌單建立編輯多選排序、收藏、最近播放、定時關閉、全屏/迷你播放器，點歌直接播介面無廣告。",
+  "sha256": "d9d2ed32da8079accf2af6731bd3f0e1f4f3ff473f513458ff59db30a729c6e7",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla27.apk.b64",
+  "versionCode": 27,
+  "versionName": "小蔡導航Valhalla版V3.6"
 }

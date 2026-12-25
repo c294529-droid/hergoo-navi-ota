@@ -1,7 +1,7 @@
 {
-  "notes": "V5.3：🎵音樂修復：搜尋競速秒出結果、打字即時建議、分類熱門、點歌直接播（修好手機上嵌入被擋播不了的問題），排行榜收藏上下首隨機循環，播報自動壓低音樂。",
-  "sha256": "05cb081ea3da246a51e8ee681358023e44aa88cfcaa4333ce84b09c3b320a179",
-  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi141.apk.b64",
-  "versionCode": 141,
-  "versionName": "小蔡導航V5.3"
+  "notes": "小蔡導航V5.4：🎵完整音樂：發現音樂、排行榜、最新、華語台語粵語日韓西洋、熱門歌手、搜尋歌曲歌手專輯、我的歌單建立編輯多選排序、收藏、最近播放、定時關閉、全屏/迷你播放器，點歌直接播介面無廣告。",
+  "sha256": "9e5b3f42bb2a66775f546e2614bf0afd2f4ccfec26514448cbf525f03622b312",
+  "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi142.apk.b64",
+  "versionCode": 142,
+  "versionName": "小蔡導航V5.4"
 }
