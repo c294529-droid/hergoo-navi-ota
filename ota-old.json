@@ -1,7 +1,7 @@
 {
- "notes": "V6.4：隧道出來進度不凍結、共用請求取消不誤殺、步行第三備援；公車交管不報對向、環狀路線可搭、FM音量不鎖15%、音樂選歌/快取修正；語音五候選挑地址、台中火車站認外縣市；區間跳過入口也啟動、超速計時不跨趟、抵達警示不尾播；金鑰不被舊值蓋、OTA重按不卡、返回鍵冷啟動可退。",
- "sha256": "5e545f41ccce6f00a00ce55a5ef2907b0106a4ce1afb214210fd9343e694895c",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi152.apk.b64",
- "versionCode": 152,
- "versionName": "小蔡導航V6.4"
+ "notes": "V6.5：進度不被平行路段拉回、無路線不誤判抵達、換目的地不繞舊停靠、彎道測速路線方向判順向、對向事故不警示、高架不遲播、區間中途離開靜默結束、限速牌關閉不自回；搜尋最近優先、公司查更廣、轉彎提示過期不重播；公車轉乘多站候選總時間評分、ETA畫面更新、缺座標不亂報；FM探測不毒化、退出還原音量；音樂停止音量回正常、刪歌不復活、播放器逾時交代；OTA新版不被舊下載遮蔽、深連結不蓋設定、退出不跳安裝、金鑰清除不復活。",
+ "sha256": "87c71ed2600b3a7239310e0f75a9f5751d9f60087c728c9da0bc44da4497461b",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi153.apk.b64",
+ "versionCode": 153,
+ "versionName": "小蔡導航V6.5"
 }
