@@ -1,7 +1,7 @@
 {
- "notes": "V4.7：進度不被平行路段拉回、無路線不誤判抵達、換目的地不繞舊停靠、彎道測速路線方向判順向、對向事故不警示、高架不遲播、區間中途離開靜默結束、限速牌關閉不自回；搜尋最近優先、公司查更廣、轉彎提示過期不重播；公車轉乘多站候選總時間評分、ETA畫面更新、缺座標不亂報；FM探測不毒化、退出還原音量；音樂停止音量回正常、刪歌不復活、播放器逾時交代；OTA新版不被舊下載遮蔽、深連結不蓋設定、退出不跳安裝、金鑰清除不復活。",
- "sha256": "bbacb31b6de7de919ae6efd9c9d91216b598ca92d617a4cae888c93b5d2893d3",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla38.apk.b64",
- "versionCode": 38,
- "versionName": "小蔡導航Valhalla版V4.7"
+ "notes": "V4.8：真迴轉車頭跟上、停靠點商場醫院中心算抵達、更快路線省3-5分提示、下交流道限速不殘留110、區間南北向跳點啟動；搜尋周邊不再誤標5公里外、品牌藥局銀行不被擠掉；國道客運ETA、桃園台鐵站、高鐵不誤認台鐵；語音最近的連鎖店與疊加語尾、沿途長路線36公里走廊；金鑰清除重存不消失、設定更新裝最新、FM不被音樂面板蓋、播報停FM音量回原值、音樂收藏刪歌同步、解析中歌不被跳掉。",
+ "sha256": "a3714a551c7cac5029d6301d5f9b98bd0bac4c3ed1663de20ce1bc01ae2c1755",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla39.apk.b64",
+ "versionCode": 39,
+ "versionName": "小蔡導航Valhalla版V4.8"
 }
