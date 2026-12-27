@@ -1,7 +1,7 @@
 {
- "notes": "V5.4：音樂面板搜尋下方標題、分類與歌單改用捲軸整區捲動，不再擠壓歌單只剩一列；切分頁或搜尋自動回到頂部，播放控制固定在下方不跟著捲；收藏與歌單圖示縮小。",
- "sha256": "efb82fee588f2774261b95f4bf688602104f27517c1ea3cd0cbe355eba1918bb",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla45.apk.b64",
- "versionCode": 45,
- "versionName": "小蔡導航Valhalla版V5.4"
+ "notes": "V5.5：音樂欄位解開調整，音樂面板右上「🎚 調整」可拉滑桿即時改面板高度、歌曲框高寬、按鈕框高、欄位間距、左右邊距、字體、圓角、邊框與行高，拉了立刻生效並保存；下方顯示參數可複製傳回鎖定，也可還原預設。發現／排行榜／分類／歌單／收藏標題列固定在搜尋框下方不捲，下方分類與搜尋結果才用捲軸捲。",
+ "sha256": "cde5854b399c37ce6bb49bf1158b9903937cbc48fdb321e563ee0ce4e20cb958",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla46.apk.b64",
+ "versionCode": 46,
+ "versionName": "小蔡導航Valhalla版V5.5"
 }
