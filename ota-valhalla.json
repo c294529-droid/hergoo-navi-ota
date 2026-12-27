@@ -1,7 +1,7 @@
 {
- "notes": "V6.0：引擎慢時備援並行競速不再乾等、白牌機車避快速道路、停靠點不叫迴轉、國道塞車不誤重規劃、ETA依路段時間更準、連續轉彎合併播報、公車到站每分鐘刷新、測速已通過不搶警示、區間彎道不誤判離開、FM備援與音樂跳歌定時修正。",
- "sha256": "6459e665170a287ba6919e7654ab04dda424046d238351e81200a9632fd99f38",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla51.apk.b64",
- "versionCode": 51,
- "versionName": "小蔡導航Valhalla版V6.0"
+ "notes": "V6.1：左下路況小圖與文字放大50%，其他不動。",
+ "sha256": "17f16522cbc716ab55c5f5dd36de7e82f6623a1a181a21164c035d67ce86ac46",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla52.apk.b64",
+ "versionCode": 52,
+ "versionName": "小蔡導航Valhalla版V6.1"
 }

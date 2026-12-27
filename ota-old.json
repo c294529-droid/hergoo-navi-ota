@@ -1,7 +1,7 @@
 {
- "notes": "V7.8：引擎慢時備援並行競速不再乾等、白牌機車避快速道路、停靠點不叫迴轉、國道塞車不誤重規劃、ETA依路段時間更準、連續轉彎合併播報、公車到站每分鐘刷新、測速已通過不搶警示、區間彎道不誤判離開、FM備援與音樂跳歌定時修正。",
- "sha256": "d8dc8ef9fcb097ff47fc3b7fab5e5448f486e504da3ee4818e9db7cd153ee357",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi166.apk.b64",
- "versionCode": 166,
- "versionName": "小蔡導航V7.8"
+ "notes": "V7.9：左下路況小圖與文字放大50%，其他不動。",
+ "sha256": "a50623355d0ee4acf19c8866c7dc5ae3c1f539cefbb14c12eda7043b91273df0",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi167.apk.b64",
+ "versionCode": 167,
+ "versionName": "小蔡導航V7.9"
 }
