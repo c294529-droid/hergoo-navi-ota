@@ -1,7 +1,7 @@
 {
- "notes": "V7.4：音樂欄位參數依 Hg 傳回鎖定（面板68、歌曲框高34、按鈕26、間距0、邊距5、字體70%、圓角10、邊框3、行高150%），調整功能已隱藏不再顯示。發現／排行榜／分類／歌單／收藏標題列固定，分類下的華語、台語、粵語、日語、韓語、西洋、歌手、最新、最近等選項也固定不捲，只有底下歌單用捲軸捲。",
- "sha256": "0ccac74fa5b288aa9b98ad2b2455bb5e50110ed3a264c77caf21ee5012c7c102",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi162.apk.b64",
- "versionCode": 162,
- "versionName": "小蔡導航V7.4"
+ "notes": "V7.5：音樂播放控制改抽屜——收藏／歌單／停止／隨機／循環／定時與上一首／暫停／下一首平時收起來，只留一條把手，往上划或點把手才展開，往下划收回，歌單看得到更多。返回鍵先收抽屜再關面板；關面板或停止後下次打開維持收合。",
+ "sha256": "2c048d64c8b133dbb38e79944cbb7736899962097a1dc400f75d93d2b1963348",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi163.apk.b64",
+ "versionCode": 163,
+ "versionName": "小蔡導航V7.5"
 }

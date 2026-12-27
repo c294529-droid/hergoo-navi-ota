@@ -1,7 +1,7 @@
 {
- "notes": "V5.6：音樂欄位參數依 Hg 傳回鎖定（面板68、歌曲框高34、按鈕26、間距0、邊距5、字體70%、圓角10、邊框3、行高150%），調整功能已隱藏不再顯示。發現／排行榜／分類／歌單／收藏標題列固定，分類下的華語、台語、粵語、日語、韓語、西洋、歌手、最新、最近等選項也固定不捲，只有底下歌單用捲軸捲。",
- "sha256": "0534582960864132fe609267da26cc89e2b641b06186f7f92ba62424959b74c6",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla47.apk.b64",
- "versionCode": 47,
- "versionName": "小蔡導航Valhalla版V5.6"
+ "notes": "V5.7：音樂播放控制改抽屜——收藏／歌單／停止／隨機／循環／定時與上一首／暫停／下一首平時收起來，只留一條把手，往上划或點把手才展開，往下划收回，歌單看得到更多。返回鍵先收抽屜再關面板；關面板或停止後下次打開維持收合。",
+ "sha256": "f8959665c7578ae5414ea8b0438be8a82618a850bffb9cd65acb2cf45aaf625f",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla48.apk.b64",
+ "versionCode": 48,
+ "versionName": "小蔡導航Valhalla版V5.7"
 }
