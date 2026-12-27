@@ -1,7 +1,7 @@
 {
- "notes": "V8.1：往回開導航不再卡死、平行回程不再誤跳進度、測速近距離首見也報限速、塞車ETA不再重複計算、區間測速爬行不灌水、轉彎後限速立即重查、沿途天氣不顯示舊路線、地址中文數字寫法也能精確命中、公車站序不重複計站、音樂歌單改名刪除可用、手機直立車架羅盤方向正確。",
- "sha256": "8676e22b0df19d28acde49808eff69bd788509dd89f00fa6c70b8e61992207ec",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi169.apk.b64",
- "versionCode": 169,
- "versionName": "小蔡導航V8.1"
+ "notes": "V8.2：紅燈倒數自動學習校準（停等後記綠燈、~為推估）、ETA加入紅綠燈與轉彎延誤＋跨行程學習配速＋平滑不跳、右下定位圓圈加大50%線條加粗、事故施工與測速照相小圖顯示在地圖實際位置（事故需TDX金鑰）。",
+ "sha256": "66c23593129b72e5fc03e779bb2a1fe991bc2806bf4454e05d2b871ddd298bed",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi170.apk.b64",
+ "versionCode": 170,
+ "versionName": "小蔡導航V8.2"
 }

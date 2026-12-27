@@ -1,7 +1,7 @@
 {
- "notes": "V6.3：往回開導航不再卡死、平行回程不再誤跳進度、測速近距離首見也報限速、塞車ETA不再重複計算、區間測速爬行不灌水、轉彎後限速立即重查、沿途天氣不顯示舊路線、地址中文數字寫法也能精確命中、公車站序不重複計站、音樂歌單改名刪除可用、手機直立車架羅盤方向正確。",
- "sha256": "88ce44217318919320cc426bc52853755219c0fcd73e6f4ccb314f4f33a87667",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla54.apk.b64",
- "versionCode": 54,
- "versionName": "小蔡導航Valhalla版V6.3"
+ "notes": "V6.4：紅燈倒數自動學習校準（停等後記綠燈、~為推估）、ETA加入紅綠燈與轉彎延誤＋跨行程學習配速＋平滑不跳、右下定位圓圈加大50%線條加粗、事故施工與測速照相小圖顯示在地圖實際位置（事故需TDX金鑰）。",
+ "sha256": "fc476817b58a6583c7ea99532fe69d2bec4ac537879ca9099a3dcdc638e1f299",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla55.apk.b64",
+ "versionCode": 55,
+ "versionName": "小蔡導航Valhalla版V6.4"
 }
