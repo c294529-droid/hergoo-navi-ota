@@ -1,7 +1,7 @@
 {
- "notes": "V5.7：音樂播放控制改抽屜——收藏／歌單／停止／隨機／循環／定時與上一首／暫停／下一首平時收起來，只留一條把手，往上划或點把手才展開，往下划收回，歌單看得到更多。返回鍵先收抽屜再關面板；關面板或停止後下次打開維持收合。",
- "sha256": "f8959665c7578ae5414ea8b0438be8a82618a850bffb9cd65acb2cf45aaf625f",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla48.apk.b64",
- "versionCode": 48,
- "versionName": "小蔡導航Valhalla版V5.7"
+ "notes": "V5.8：音樂選擇後顯示的歌單字體大一倍（歌名與副標），其他版面不動。",
+ "sha256": "a63071cd0ac4b695f7fc0b811fbe9218aee5f4969339d3e782303cbfb97b3516",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla49.apk.b64",
+ "versionCode": 49,
+ "versionName": "小蔡導航Valhalla版V5.8"
 }
