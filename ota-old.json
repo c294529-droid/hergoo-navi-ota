@@ -1,7 +1,7 @@
 {
- "notes": "V7.9：左下路況小圖與文字放大50%，其他不動。",
- "sha256": "a50623355d0ee4acf19c8866c7dc5ae3c1f539cefbb14c12eda7043b91273df0",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi167.apk.b64",
- "versionCode": 167,
- "versionName": "小蔡導航V7.9"
+ "notes": "V8.0：機車規劃備援並行競速不再乾等、隧道出口定位不凍結、粗定位不誤重規劃、連續短轉彎提前合併播報、區間測速只認路線上的入口、搜尋斷網保留快取建議、公車上下車依實際搭乘距離選站、語音路名不改壞、背景導航定位不降速、已下載舊更新不再擋新版檢查。",
+ "sha256": "74af2e6cf46286737924cec3e95ecaedf5abf63762d930361fa375f9f0adb945",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi168.apk.b64",
+ "versionCode": 168,
+ "versionName": "小蔡導航V8.0"
 }

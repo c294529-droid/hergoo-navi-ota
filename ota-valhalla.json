@@ -1,7 +1,7 @@
 {
- "notes": "V6.1：左下路況小圖與文字放大50%，其他不動。",
- "sha256": "17f16522cbc716ab55c5f5dd36de7e82f6623a1a181a21164c035d67ce86ac46",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla52.apk.b64",
- "versionCode": 52,
- "versionName": "小蔡導航Valhalla版V6.1"
+ "notes": "V6.2：機車規劃備援並行競速不再乾等、隧道出口定位不凍結、粗定位不誤重規劃、連續短轉彎提前合併播報、區間測速只認路線上的入口、搜尋斷網保留快取建議、公車上下車依實際搭乘距離選站、語音路名不改壞、背景導航定位不降速、已下載舊更新不再擋新版檢查。",
+ "sha256": "93fb41e75374b09b7d2d783b72954fa28128d287df924a46f6ad6e8b676ac0fb",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla53.apk.b64",
+ "versionCode": 53,
+ "versionName": "小蔡導航Valhalla版V6.2"
 }
