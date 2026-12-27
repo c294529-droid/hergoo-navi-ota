@@ -1,7 +1,7 @@
 {
- "notes": "V7.3：音樂欄位解開調整，音樂面板右上「🎚 調整」可拉滑桿即時改面板高度、歌曲框高寬、按鈕框高、欄位間距、左右邊距、字體、圓角、邊框與行高，拉了立刻生效並保存；下方顯示參數可複製傳回鎖定，也可還原預設。發現／排行榜／分類／歌單／收藏標題列固定在搜尋框下方不捲，下方分類與搜尋結果才用捲軸捲。",
- "sha256": "7b4b8f2f0fa4edb42b19d564566948393411c5d2d32aa9dfdda666253fff19b2",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi161.apk.b64",
- "versionCode": 161,
- "versionName": "小蔡導航V7.3"
+ "notes": "V7.4：音樂欄位參數依 Hg 傳回鎖定（面板68、歌曲框高34、按鈕26、間距0、邊距5、字體70%、圓角10、邊框3、行高150%），調整功能已隱藏不再顯示。發現／排行榜／分類／歌單／收藏標題列固定，分類下的華語、台語、粵語、日語、韓語、西洋、歌手、最新、最近等選項也固定不捲，只有底下歌單用捲軸捲。",
+ "sha256": "0ccac74fa5b288aa9b98ad2b2455bb5e50110ed3a264c77caf21ee5012c7c102",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi162.apk.b64",
+ "versionCode": 162,
+ "versionName": "小蔡導航V7.4"
 }
