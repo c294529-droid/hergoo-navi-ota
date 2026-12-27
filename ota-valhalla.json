@@ -1,7 +1,7 @@
 {
- "notes": "V5.8：音樂選擇後顯示的歌單字體大一倍（歌名與副標），其他版面不動。",
- "sha256": "a63071cd0ac4b695f7fc0b811fbe9218aee5f4969339d3e782303cbfb97b3516",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla49.apk.b64",
- "versionCode": 49,
- "versionName": "小蔡導航Valhalla版V5.8"
+ "notes": "V5.9：斷網改目的地恢復後自動重規劃、大型地點抵達、限速分方向快取、ETA只算前方壅塞、語音地址免說號、公車站較遠也查得到、試聽與音樂定時修正、OTA取消不再重彈。",
+ "sha256": "9fdd3833f40cfa7a579157a8ae70dec2f244e72b0c8781cdf9ab2bfeacb165d1",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla50.apk.b64",
+ "versionCode": 50,
+ "versionName": "小蔡導航Valhalla版V5.9"
 }

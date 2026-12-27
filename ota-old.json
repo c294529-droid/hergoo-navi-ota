@@ -1,7 +1,7 @@
 {
- "notes": "V7.6：音樂選擇後顯示的歌單字體大一倍（歌名與副標），其他版面不動。",
- "sha256": "61159e8abe003e41cf188b15461af2f3d43d4c203c67834406a24aaf076a57a4",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi164.apk.b64",
- "versionCode": 164,
- "versionName": "小蔡導航V7.6"
+ "notes": "V7.7：斷網改目的地恢復後自動重規劃、大型地點抵達、限速分方向快取、ETA只算前方壅塞、語音地址免說號、公車站較遠也查得到、試聽與音樂定時修正、OTA取消不再重彈。",
+ "sha256": "17e7366a8008f107b4827409967e89080d3351fef372a4a719d26c8230694068",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi165.apk.b64",
+ "versionCode": 165,
+ "versionName": "小蔡導航V7.7"
 }
