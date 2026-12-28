@@ -1,7 +1,7 @@
 {
- "notes": "V8.3：定位圓圈本身加大加粗、按鈕底圖還原原尺寸（上一版誤把底框一起放大）；紅燈學習校準、ETA延誤與學習配速、事故測速小圖維持。",
- "sha256": "8f45c622d735f3018113da37bdb859e85826d2882579483798700aba8c4ac34c",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi171.apk.b64",
- "versionCode": 171,
- "versionName": "小蔡導航V8.3"
+ "notes": "V8.4：音樂定時不再被換歌重置、公車趕車判斷依你現在位置即時更新、下交流道近距離重規劃也補播預告、市區定位抖動不再連環重規劃、更快路線5分鐘重評且前方塞車加重立即重評、紅燈倒數重規劃不消失、高速限速牌不空窗、公司登記故障不寫壞搜尋快取。",
+ "sha256": "ac5251b2eb43c633de17fa6fdee107f96c1cb8c351d4a7956bf6fdd861731a64",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi172.apk.b64",
+ "versionCode": 172,
+ "versionName": "小蔡導航V8.4"
 }
