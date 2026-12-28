@@ -1,7 +1,7 @@
 {
- "notes": "V8.7：對向車道事故與測速照相不通知，只通知順向（方向資料＋路線左側位置雙重判斷）。",
- "sha256": "e0bbcebc8d897f0d861e4dd6c86086cc61cdbf430897275e250752b0a01baa81",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi175.apk.b64",
- "versionCode": 175,
- "versionName": "小蔡導航V8.7"
+ "notes": "V8.8：深度優化——音樂面板首開空白修復、之號門牌精確搜尋、短程步行方案、限速/紅燈/ETA 邏輯修正、對向警示不重複播報、OTA 通知與語音穩定。",
+ "sha256": "bb5568078cd3d7599c7766587dc19dcf4b3112bb394a942435d63fb0837ef06d",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi176.apk.b64",
+ "versionCode": 176,
+ "versionName": "小蔡導航V8.8"
 }

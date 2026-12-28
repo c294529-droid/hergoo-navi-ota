@@ -1,7 +1,7 @@
 {
- "notes": "V6.9：對向車道事故與測速照相不通知，只通知順向（方向資料＋路線左側位置雙重判斷）。",
- "sha256": "18b2270a00893053ec92efba53ae85855ee640f6dabd5631efe68e1f2565c31c",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla60.apk.b64",
- "versionCode": 60,
- "versionName": "小蔡導航Valhalla版V6.9"
+ "notes": "V7.0：深度優化——音樂面板首開空白修復、之號門牌精確搜尋、短程步行方案、限速/紅燈/ETA 邏輯修正、對向警示不重複播報、OTA 通知與語音穩定。",
+ "sha256": "253c8b0efd21aee9f37d1cca7a37b8492622fe7ed46b02d2535eca869a55cb1f",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla61.apk.b64",
+ "versionCode": 61,
+ "versionName": "小蔡導航Valhalla版V7.0"
 }
