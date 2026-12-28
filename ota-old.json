@@ -1,7 +1,7 @@
 {
- "notes": "V8.8：深度優化——音樂面板首開空白修復、之號門牌精確搜尋、短程步行方案、限速/紅燈/ETA 邏輯修正、對向警示不重複播報、OTA 通知與語音穩定。",
- "sha256": "bb5568078cd3d7599c7766587dc19dcf4b3112bb394a942435d63fb0837ef06d",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi176.apk.b64",
- "versionCode": 176,
- "versionName": "小蔡導航V8.8"
+ "notes": "V8.9：深度優化——紅燈偵測覆蓋與ETA、重規劃進度即時對齊、轉彎提示不被警示吞掉、粗定位不拖車位、限速/事故/搜尋/公車/語音回家修正、深色切換不中斷導航、金鑰只存手機。",
+ "sha256": "605fc37ff2264fa6160612e6221fc72142568e6ba4a945f2fb9ba978f24a5de5",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi177.apk.b64",
+ "versionCode": 177,
+ "versionName": "小蔡導航V8.9"
 }
