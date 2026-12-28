@@ -1,7 +1,7 @@
 {
- "notes": "V8.5：音樂小圖移到廣播小圖左邊、住家小圖移到新增導航小圖右邊、懸浮小窗取消視角切換。",
- "sha256": "a3175598c5f8fbe29f7dbd861ed6ee48a34bb73c1c3c0220caf06b683e8dfa65",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi173.apk.b64",
- "versionCode": 173,
- "versionName": "小蔡導航V8.5"
+ "notes": "V8.6：懸浮小窗不顯示測速照相與事故小圖（太小看不清），全螢幕照常顯示、警示語音不變。",
+ "sha256": "29d0c25a476fd9c0f04795ed46a28fe50fc914a8a229f7dcc988f282ab41e54f",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi174.apk.b64",
+ "versionCode": 174,
+ "versionName": "小蔡導航V8.6"
 }
