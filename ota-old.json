@@ -1,7 +1,7 @@
 {
- "notes": "V8.6：懸浮小窗不顯示測速照相與事故小圖（太小看不清），全螢幕照常顯示、警示語音不變。",
- "sha256": "29d0c25a476fd9c0f04795ed46a28fe50fc914a8a229f7dcc988f282ab41e54f",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi174.apk.b64",
- "versionCode": 174,
- "versionName": "小蔡導航V8.6"
+ "notes": "V8.7：對向車道事故與測速照相不通知，只通知順向（方向資料＋路線左側位置雙重判斷）。",
+ "sha256": "e0bbcebc8d897f0d861e4dd6c86086cc61cdbf430897275e250752b0a01baa81",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi175.apk.b64",
+ "versionCode": 175,
+ "versionName": "小蔡導航V8.7"
 }

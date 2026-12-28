@@ -1,7 +1,7 @@
 {
- "notes": "V6.8：懸浮小窗不顯示測速照相與事故小圖（太小看不清），全螢幕照常顯示、警示語音不變。",
- "sha256": "6c5a3a5b36fbb22e529a35757e2b6fd6164d69fb03dd401c04342b84761d7b2c",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla59.apk.b64",
- "versionCode": 59,
- "versionName": "小蔡導航Valhalla版V6.8"
+ "notes": "V6.9：對向車道事故與測速照相不通知，只通知順向（方向資料＋路線左側位置雙重判斷）。",
+ "sha256": "18b2270a00893053ec92efba53ae85855ee640f6dabd5631efe68e1f2565c31c",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla60.apk.b64",
+ "versionCode": 60,
+ "versionName": "小蔡導航Valhalla版V6.9"
 }
