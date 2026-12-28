@@ -1,7 +1,7 @@
 {
- "notes": "V8.2：紅燈倒數自動學習校準（停等後記綠燈、~為推估）、ETA加入紅綠燈與轉彎延誤＋跨行程學習配速＋平滑不跳、右下定位圓圈加大50%線條加粗、事故施工與測速照相小圖顯示在地圖實際位置（事故需TDX金鑰）。",
- "sha256": "66c23593129b72e5fc03e779bb2a1fe991bc2806bf4454e05d2b871ddd298bed",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi170.apk.b64",
- "versionCode": 170,
- "versionName": "小蔡導航V8.2"
+ "notes": "V8.3：定位圓圈本身加大加粗、按鈕底圖還原原尺寸（上一版誤把底框一起放大）；紅燈學習校準、ETA延誤與學習配速、事故測速小圖維持。",
+ "sha256": "8f45c622d735f3018113da37bdb859e85826d2882579483798700aba8c4ac34c",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi171.apk.b64",
+ "versionCode": 171,
+ "versionName": "小蔡導航V8.3"
 }

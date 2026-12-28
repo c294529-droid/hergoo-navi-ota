@@ -1,7 +1,7 @@
 {
- "notes": "V6.4：紅燈倒數自動學習校準（停等後記綠燈、~為推估）、ETA加入紅綠燈與轉彎延誤＋跨行程學習配速＋平滑不跳、右下定位圓圈加大50%線條加粗、事故施工與測速照相小圖顯示在地圖實際位置（事故需TDX金鑰）。",
- "sha256": "fc476817b58a6583c7ea99532fe69d2bec4ac537879ca9099a3dcdc638e1f299",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla55.apk.b64",
- "versionCode": 55,
- "versionName": "小蔡導航Valhalla版V6.4"
+ "notes": "V6.5：定位圓圈本身加大加粗、按鈕底圖還原原尺寸（上一版誤把底框一起放大）；紅燈學習校準、ETA延誤與學習配速、事故測速小圖維持。",
+ "sha256": "d663c3d35d0c9ee2912cc27b9c32c091e993292eb7a72707887e2a86bddcf9c9",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/valhalla56.apk.b64",
+ "versionCode": 56,
+ "versionName": "小蔡導航Valhalla版V6.5"
 }
