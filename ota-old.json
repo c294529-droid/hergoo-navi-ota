@@ -1,7 +1,7 @@
 {
- "notes": "V8.4：音樂定時不再被換歌重置、公車趕車判斷依你現在位置即時更新、下交流道近距離重規劃也補播預告、市區定位抖動不再連環重規劃、更快路線5分鐘重評且前方塞車加重立即重評、紅燈倒數重規劃不消失、高速限速牌不空窗、公司登記故障不寫壞搜尋快取。",
- "sha256": "ac5251b2eb43c633de17fa6fdee107f96c1cb8c351d4a7956bf6fdd861731a64",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi172.apk.b64",
- "versionCode": 172,
- "versionName": "小蔡導航V8.4"
+ "notes": "V8.5：音樂小圖移到廣播小圖左邊、住家小圖移到新增導航小圖右邊、懸浮小窗取消視角切換。",
+ "sha256": "a3175598c5f8fbe29f7dbd861ed6ee48a34bb73c1c3c0220caf06b683e8dfa65",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi173.apk.b64",
+ "versionCode": 173,
+ "versionName": "小蔡導航V8.5"
 }
