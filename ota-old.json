@@ -1,7 +1,7 @@
 {
- "notes": "V9.1：緊急修順向測速照相必播——北上/南下測速在道路彎曲段不再被方向閘門誤殺、分隔島順向測速照常500/300公尺語音100公尺嗶嗶、對向車道測速與事故仍不播報。",
- "sha256": "f9b562c3407452127cd829d8546b03658afb719ab92915fd0513e6380714032a",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi179.apk.b64",
- "versionCode": 179,
- "versionName": "小蔡導航V9.1"
+ "notes": "V9.2：深度優化——橫向道路測速/事故不誤報但彎道順向照播、區間測速彎道入口照常計時、重規劃進度對齊不播已通過測速、語音遲到結果不搶畫面、搜尋快取不被即時建議覆寫、公車趕車依目前位置、加油站第二來源合併不丟選取、休息站去重、刪歌單停播、紅燈學習更誠實、FM/音樂/OTA/TTS 原生修正。",
+ "sha256": "d6b0080f9bbe4b20f47632bb40b3b6e254d508822b51d49721eb42f3af23d147",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi180.apk.b64",
+ "versionCode": 180,
+ "versionName": "小蔡導航V9.2"
 }
