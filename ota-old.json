@@ -1,7 +1,7 @@
 {
- "notes": "V9.3：深度優化——背景導航加前景服務定位不被系統節流、更快路線長路段正確計算、偏離重規劃不再無限迴圈、區間測速座標偏移照常計時且加停靠不中斷、粗定位不凍結警示、紅燈學習擋車龍假起步、ETA 語音與畫面一致、繞一圈回來順向測速照播、FM 備援連結心跳重置、天氣再點可關、返回鍵先關最上層、懸浮窗更乾淨、廁所充電站找得到、7-11小七就近搜尋、公車抵達時刻即時更新、語音搜尋不被麥克風權限擋、音樂壓低音量不遺失、TTS 語音備援。",
- "sha256": "9142bd49135730196af4c2026de8817754963552ac53e359fa3f64612a574c1d",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi181.apk.b64",
- "versionCode": 181,
- "versionName": "小蔡導航V9.3"
+ "notes": "V9.4：沿途天氣播報修正——不再重複「前方前方」，改播「前方1.3公里預計毛毛雨」；橫幅同步修正。",
+ "sha256": "d466d2f48c534f7f35010841cb1b30819969a83d510d9c6230a840e5b1d54fcd",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi182.apk.b64",
+ "versionCode": 182,
+ "versionName": "小蔡導航V9.4"
 }
