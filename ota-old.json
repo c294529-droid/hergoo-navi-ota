@@ -1,7 +1,7 @@
 {
- "notes": "V10.0：深度修復——改目的地規劃失敗轉彎語音不再全滅、東西向/雙向測速順向照播、事故近距離補語音、搜尋不誤導遠方分店且部分失敗不入快取、引擎競速取消輸家、公車轉乘限流、音樂緩衝看門狗、OTA通知不被導航通知蓋掉、FM音量不覆寫手動調整。",
- "sha256": "f7737fe92376e51267e64fd2ad54cb335504056bcd8a3398ee3d9581488f769f",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi188.apk.b64",
- "versionCode": 188,
- "versionName": "小蔡導航V10.0"
+ "notes": "V10.1：深度修復——最後路口橫幅不再指回已過轉彎、測速雙嗶三嗶不被語音打斷吃掉、懸浮窗不再顯示幽靈限速牌、沒到的停靠點不再假報已抵達、ETA學習不再把塞車學成習慣、規劃中改搜尋不再卡住、台中逢甲夜市這類打法認得外縣市、沿途天氣距離即時重算、過期路況不再假裝即時、OTA自動下載完成只提示不跳安裝器、100公尺急嗶廣播音量不再忽大忽小、音樂定時只算播放時間、語音引擎失敗會自動重建。",
+ "sha256": "e9da7f36e54d6d51c72ac49cc4f40c78da385e52ef564c19c72f6c55277a39ff",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi189.apk.b64",
+ "versionCode": 189,
+ "versionName": "小蔡導航V10.1"
 }
