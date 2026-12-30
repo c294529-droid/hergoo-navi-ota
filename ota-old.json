@@ -1,7 +1,7 @@
 {
- "notes": "V9.8：測速接近警示音更急促——500公尺雙短嗶、300公尺三短嗶、100公尺四連急嗶，越接近越緊張；順向500/300/100節奏與語音不變，對向仍不播。",
- "sha256": "2d436027ec6d4b71c631c44ef85b058bb643158ed4a9f79a83e9be691c82363a",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi186.apk.b64",
- "versionCode": 186,
- "versionName": "小蔡導航V9.8"
+ "notes": "V9.9：順向測速照相進入100公尺後持續急嗶直到通過才停，通過播已通過；對向仍不播，取消導航立即停嗶。",
+ "sha256": "eb8b7346dcc7108ad51f394d859e189b762c719a064e56c93a7b5d7b6228d5fd",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi187.apk.b64",
+ "versionCode": 187,
+ "versionName": "小蔡導航V9.9"
 }
