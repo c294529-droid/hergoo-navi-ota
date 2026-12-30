@@ -1,7 +1,7 @@
 {
- "notes": "V9.9：順向測速照相進入100公尺後持續急嗶直到通過才停，通過播已通過；對向仍不播，取消導航立即停嗶。",
- "sha256": "eb8b7346dcc7108ad51f394d859e189b762c719a064e56c93a7b5d7b6228d5fd",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi187.apk.b64",
- "versionCode": 187,
- "versionName": "小蔡導航V9.9"
+ "notes": "V10.0：深度修復——改目的地規劃失敗轉彎語音不再全滅、東西向/雙向測速順向照播、事故近距離補語音、搜尋不誤導遠方分店且部分失敗不入快取、引擎競速取消輸家、公車轉乘限流、音樂緩衝看門狗、OTA通知不被導航通知蓋掉、FM音量不覆寫手動調整。",
+ "sha256": "f7737fe92376e51267e64fd2ad54cb335504056bcd8a3398ee3d9581488f769f",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi188.apk.b64",
+ "versionCode": 188,
+ "versionName": "小蔡導航V10.0"
 }
