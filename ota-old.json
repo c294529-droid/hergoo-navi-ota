@@ -1,7 +1,7 @@
 {
- "notes": "V11.1：點時速圖切換公里/英里，時速數字與單位加粗加大20%，其他介面不變。順向測速照常，對向不播。",
- "sha256": "166fb784b5cb826b0a404c252787ea22868425a390d445fbb34222df5d272875",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi199.apk.b64",
- "versionCode": 199,
- "versionName": "小蔡導航V11.1"
+ "notes": "V11.2：TDX金鑰保存根源修復，填一次跨更新保留，欄位下方顯示已保存狀態（遮罩），測試連線自動保存。順向測速照常，對向不播。",
+ "sha256": "2cf744733d942b9d0be45b09b6f706be1a01c5a2ded7bcf58b386d3cc53ff878",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi200.apk.b64",
+ "versionCode": 200,
+ "versionName": "小蔡導航V11.2"
 }
