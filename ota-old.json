@@ -1,7 +1,7 @@
 {
- "notes": "V11.2：TDX金鑰保存根源修復，填一次跨更新保留，欄位下方顯示已保存狀態（遮罩），測試連線自動保存。順向測速照常，對向不播。",
- "sha256": "2cf744733d942b9d0be45b09b6f706be1a01c5a2ded7bcf58b386d3cc53ff878",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi200.apk.b64",
- "versionCode": 200,
- "versionName": "小蔡導航V11.2"
+ "notes": "V11.3：換目的地規劃失敗不再播舊路線、已知順向測速寬路不漏播、縣轄市地址與跨城市搜尋修正、對向休息站排後、金鑰填寫不跳頂。順向測速照常，對向不播。",
+ "sha256": "785dd7f17c2e2d06eee5c0ef77727367e84e251751e42f7d68a654a3a9e9a460",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi201.apk.b64",
+ "versionCode": 201,
+ "versionName": "小蔡導航V11.3"
 }
