@@ -1,7 +1,7 @@
 {
- "notes": "V10.7：緊急修對向測速誤報——全面稽核方向判定：無方向資料的對向車道點（座標在中心線／分隔島、左側20公尺內）以前會全程播報，現在以橫向位置判定對向不播；路線未到／規劃失敗的直線模式不再亂播對向；髮夾彎回程段不再提前播對向點；已通過播報前先複核方向；東西向標籤不再誤判雙向。順向測速500雙嗶、300三嗶、100持續急嗶到通過照常，對向不播。",
- "sha256": "268c21904a40d8728971e4de3d5518812967c2848d0cda8a898ec95c4ab52aaa",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi195.apk.b64",
- "versionCode": 195,
- "versionName": "小蔡導航V10.7"
+ "notes": "V10.8：對向測速稽核補完——混合方向標籤（北向南下）不再解析反轉、往北下橋這類方向補齊、斜向（東南向）不截斷、同座標重複點只播一次、區間雙向入口不被出口方向誤擋。順向500雙嗶、300三嗶、100持續急嗶照常，對向不播。常態導航地圖拉大20%，其他介面不變。",
+ "sha256": "6b2b3a9e712c1cea195cf1b1d5fa6a602095d0d0d3079a3da3bf18bdb7915ed4",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi196.apk.b64",
+ "versionCode": 196,
+ "versionName": "小蔡導航V10.8"
 }
