@@ -1,7 +1,7 @@
 {
- "notes": "V10.9：限速標示放大20%（主畫面限速牌與數字同步放大），其他介面與常態導航地圖拉大20%不變。順向測速500雙嗶、300三嗶、100持續急嗶照常，對向不播。",
- "sha256": "e254f01ad4a78dbf76e67f9cd7f9884ea076e7f4678e7b94f5445a3319acfc39",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi197.apk.b64",
- "versionCode": 197,
- "versionName": "小蔡導航V10.9"
+ "notes": "V11.0：常態導航圖面再放大20%，其他介面不變。順向測速500雙嗶、300三嗶、100持續急嗶照常，對向不播。",
+ "sha256": "8ce1dabe87f500298e8e860d0afb501ef95e850622766c4ca7f682554d59c027",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi198.apk.b64",
+ "versionCode": 198,
+ "versionName": "小蔡導航V11.0"
 }
