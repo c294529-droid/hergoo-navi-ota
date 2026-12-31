@@ -1,7 +1,7 @@
 {
- "notes": "V11.3：換目的地規劃失敗不再播舊路線、已知順向測速寬路不漏播、縣轄市地址與跨城市搜尋修正、對向休息站排後、金鑰填寫不跳頂。順向測速照常，對向不播。",
- "sha256": "785dd7f17c2e2d06eee5c0ef77727367e84e251751e42f7d68a654a3a9e9a460",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi201.apk.b64",
- "versionCode": 201,
- "versionName": "小蔡導航V11.3"
+ "notes": "V11.4：順向測速寬路全階段不漏播、下交流道預告不重播、繞回同測速點重新警示、偏離重規劃失敗更快重試、新增停靠不重播轉彎、地址樓層與裸縣市寫法、特定分店與精確地名優先、TDX配額統一退避、停車事故面板移動自動更新。順向測速照常，對向不播。",
+ "sha256": "d34b5e2e03fb7a497d9286687dd6bbd4bdf39796b21685a512100a1a4abe0624",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi202.apk.b64",
+ "versionCode": 202,
+ "versionName": "小蔡導航V11.4"
 }
