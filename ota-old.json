@@ -1,7 +1,7 @@
 {
- "notes": "V10.8：對向測速稽核補完——混合方向標籤（北向南下）不再解析反轉、往北下橋這類方向補齊、斜向（東南向）不截斷、同座標重複點只播一次、區間雙向入口不被出口方向誤擋。順向500雙嗶、300三嗶、100持續急嗶照常，對向不播。常態導航地圖拉大20%，其他介面不變。",
- "sha256": "6b2b3a9e712c1cea195cf1b1d5fa6a602095d0d0d3079a3da3bf18bdb7915ed4",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi196.apk.b64",
- "versionCode": 196,
- "versionName": "小蔡導航V10.8"
+ "notes": "V10.9：限速標示放大20%（主畫面限速牌與數字同步放大），其他介面與常態導航地圖拉大20%不變。順向測速500雙嗶、300三嗶、100持續急嗶照常，對向不播。",
+ "sha256": "e254f01ad4a78dbf76e67f9cd7f9884ea076e7f4678e7b94f5445a3319acfc39",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi197.apk.b64",
+ "versionCode": 197,
+ "versionName": "小蔡導航V10.9"
 }
