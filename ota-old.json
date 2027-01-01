@@ -1,7 +1,7 @@
 {
- "notes": "V12.0：音樂鍵下方新增即時路況播報鍵（🚦），點按以 TDX／國道 VD／台中路段真資料播報前方路況：有資料路段、最近壅塞位置與平均時速、預計多花時間；無資料明說不估計。其他介面與功能不變，順向500/300/100與對向不播不變。",
- "sha256": "fe1d7f441fdfb961d852d9fafd1025983e11f02d019149179d231f4515a53512",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi208.apk.b64",
- "versionCode": 208,
- "versionName": "小蔡導航V12.0"
+ "notes": "V12.1：深度優化——重規劃後對向測速/事故不再繼承已播放寬門檻、弱網備援引擎不被總逾時誤殺、長直線路段路況正確匹配與壅塞位置、播報被打斷會重掛不消失、航向未定不亂查限速、路況鍵等新資料並標示資料年齡、FM 備援無聲會自動換連結、粗糙網路定位不再拖走車位、公車到站省 TDX 配額；順向500/300/100與對向不播不變。",
+ "sha256": "688fddb724988091bc58e97876a8fd204d2a7ac4e4fed592c64423603d5590ce",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi209.apk.b64",
+ "versionCode": 209,
+ "versionName": "小蔡導航V12.1"
 }
