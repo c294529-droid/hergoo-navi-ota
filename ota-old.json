@@ -1,7 +1,7 @@
 {
- "notes": "V11.9：國道測速限速依官方路段表校正（國三土城以南110不再誤報100，各國道同理）、高速公路休息區2公里與1公里前提醒並預告下一個距離、經過測速照相蜂鳴立即停止；另含測速/事故階段語音防消失等深度優化，順向500/300/100與對向不播不變。",
- "sha256": "865f50dd08f4b1b19b351a893afd13f6574219f390c5f06f79b6f5df3d0a9e9c",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi207.apk.b64",
- "versionCode": 207,
- "versionName": "小蔡導航V11.9"
+ "notes": "V12.0：音樂鍵下方新增即時路況播報鍵（🚦），點按以 TDX／國道 VD／台中路段真資料播報前方路況：有資料路段、最近壅塞位置與平均時速、預計多花時間；無資料明說不估計。其他介面與功能不變，順向500/300/100與對向不播不變。",
+ "sha256": "fe1d7f441fdfb961d852d9fafd1025983e11f02d019149179d231f4515a53512",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi208.apk.b64",
+ "versionCode": 208,
+ "versionName": "小蔡導航V12.0"
 }
