@@ -1,7 +1,7 @@
 {
- "notes": "V11.8：修內線限速70被外線40誤警示——導航中以路線吸附位置查限速、寬路中心線距離校正、單行與前後向限速納入判斷，平行道路分不清時不亂喊超速；順向測速500/300/100與對向不播不變。",
- "sha256": "ea9650834b5493677ef92468c619148ebf35ab6f1983a2247e5eaccb77e99895",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi206.apk.b64",
- "versionCode": 206,
- "versionName": "小蔡導航V11.8"
+ "notes": "V11.9：國道測速限速依官方路段表校正（國三土城以南110不再誤報100，各國道同理）、高速公路休息區2公里與1公里前提醒並預告下一個距離、經過測速照相蜂鳴立即停止；另含測速/事故階段語音防消失等深度優化，順向500/300/100與對向不播不變。",
+ "sha256": "865f50dd08f4b1b19b351a893afd13f6574219f390c5f06f79b6f5df3d0a9e9c",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi207.apk.b64",
+ "versionCode": 207,
+ "versionName": "小蔡導航V11.9"
 }
