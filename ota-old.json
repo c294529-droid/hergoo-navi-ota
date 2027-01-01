@@ -1,7 +1,7 @@
 {
- "notes": "V11.4：順向測速寬路全階段不漏播、下交流道預告不重播、繞回同測速點重新警示、偏離重規劃失敗更快重試、新增停靠不重播轉彎、地址樓層與裸縣市寫法、特定分店與精確地名優先、TDX配額統一退避、停車事故面板移動自動更新。順向測速照常，對向不播。",
- "sha256": "d34b5e2e03fb7a497d9286687dd6bbd4bdf39796b21685a512100a1a4abe0624",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi202.apk.b64",
- "versionCode": 202,
- "versionName": "小蔡導航V11.4"
+ "notes": "V11.5：修正到嘉義等長途時間比 Google Maps 長：備援引擎高速公路時間校準、市區學習配速不再全程套到高速公路、紅燈延誤不再外推到高速公路路段、壅塞延誤基準對齊引擎。順向測速照常，對向不播。",
+ "sha256": "13d99d73a92b25dc9aae0d7e0b3b2f480b4a0c742b682f86c28fed0cdf1545b6",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi203.apk.b64",
+ "versionCode": 203,
+ "versionName": "小蔡導航V11.5"
 }
