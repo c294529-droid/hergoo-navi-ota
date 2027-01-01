@@ -1,7 +1,7 @@
 {
- "notes": "V12.1：深度優化——重規劃後對向測速/事故不再繼承已播放寬門檻、弱網備援引擎不被總逾時誤殺、長直線路段路況正確匹配與壅塞位置、播報被打斷會重掛不消失、航向未定不亂查限速、路況鍵等新資料並標示資料年齡、FM 備援無聲會自動換連結、粗糙網路定位不再拖走車位、公車到站省 TDX 配額；順向500/300/100與對向不播不變。",
- "sha256": "688fddb724988091bc58e97876a8fd204d2a7ac4e4fed592c64423603d5590ce",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi209.apk.b64",
- "versionCode": 209,
- "versionName": "小蔡導航V12.1"
+ "notes": "V12.2：深度優化——搜尋取消真正停掉舊查詢、周邊店家不漏5公里且失敗明說、TDX被節流也會補查、公車捷運查詢失敗明說、OTA按稍後不再吵且安裝不清新連結、定位舊跳點不再瞬移、GPS斷訊時速歸零、金鑰不留明文副本、語音搜尋後音樂音量還原、FM被其他App接管乾淨停止、音樂定時不殘留、搜尋快取治慢路徑、高架距離不顯示負數；順向500/300/100與對向不播不變。",
+ "sha256": "3b234dbcafeda273fe9123fbdb62f9f58806a0912815fc6d433f2abc9aec2631",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi210.apk.b64",
+ "versionCode": 210,
+ "versionName": "小蔡導航V12.2"
 }
