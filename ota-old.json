@@ -1,7 +1,7 @@
 {
- "notes": "V11.7：修測速300公尺沒播——已播500的點不再因彎道/分隔島閘門翻面被刪，300三嗶語音、100持續急嗶照常，對向仍不播；階段語音被佇列丟棄會自動重播一次。音樂校正：搜尋/點歌來源限流重試不再被期限截斷，緩衝卡住14秒換歌。",
- "sha256": "ad131a5635ff9c3f74483e2a580cd5322ee1ac86ca25ff5b4c2496099a883de0",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi205.apk.b64",
- "versionCode": 205,
- "versionName": "小蔡導航V11.7"
+ "notes": "V11.8：修內線限速70被外線40誤警示——導航中以路線吸附位置查限速、寬路中心線距離校正、單行與前後向限速納入判斷，平行道路分不清時不亂喊超速；順向測速500/300/100與對向不播不變。",
+ "sha256": "ea9650834b5493677ef92468c619148ebf35ab6f1983a2247e5eaccb77e99895",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi206.apk.b64",
+ "versionCode": 206,
+ "versionName": "小蔡導航V11.8"
 }
