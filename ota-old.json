@@ -1,7 +1,7 @@
 {
- "notes": "V12.6：修語音喚醒「小蔡導航」無法喚醒——地圖左下新增🎤聆聽狀態（聆聽中／未授權／重試中），點它或設定「測試喚醒」可測，測試時聽到什麼會顯示出來；同音字（小菜／蕭蔡／倒航等）與句中喚醒詞都認，說完即時反應不用等；辨識卡住自動重啟。OTA 手動檢查找到新版一定跳安裝提示（按過稍後也一樣）。順向500/300/100與對向不播不變。",
- "sha256": "51b41d99982375d28b11336f93e8353aca14b76a86e479ccafb8f4454662caf3",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi214.apk.b64",
- "versionCode": 214,
- "versionName": "小蔡導航V12.6"
+ "notes": "V12.7：語音喚醒功能已取消並整功能移除——不再持續聆聽、不再喊「小蔡導航」喚醒，左下🎤狀態、設定開關與測試按鈕全拿掉，不耗電不佔麥克風。搜尋列麥克風語音搜尋照常可用。白天進隧道自動黑夜、出隧道恢復保留。順向500/300/100與對向不播不變。",
+ "sha256": "5a763f9558fedf556176f01e2243c02eb627b3c8fec96abce1962fcf2ac69a67",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi215.apk.b64",
+ "versionCode": 215,
+ "versionName": "小蔡導航V12.7"
 }
