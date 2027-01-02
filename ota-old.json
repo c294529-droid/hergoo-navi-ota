@@ -1,7 +1,7 @@
 {
- "notes": "V12.5：白天進隧道自動切黑夜地圖、出隧道恢復白天（路線隧道段判定＋GPS消失輔助，平面/橋下不誤切）；新增語音助理，喊「小蔡導航」喚醒後可說導航到某地、路況、休息區、加油站、停車、回家、結束導航（需麥克風權限，App前景/懸浮窗才喚醒，背景/鎖屏不喚醒，可在設定關閉）；順向500/300/100與對向不播不變。",
- "sha256": "c2cfe0cfde83f57a662a766afae07068c244cc7c6952ce8e73d4042ad1fb14b2",
- "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi213.apk.b64",
- "versionCode": 213,
- "versionName": "小蔡導航V12.5"
+ "notes": "V12.6：修語音喚醒「小蔡導航」無法喚醒——地圖左下新增🎤聆聽狀態（聆聽中／未授權／重試中），點它或設定「測試喚醒」可測，測試時聽到什麼會顯示出來；同音字（小菜／蕭蔡／倒航等）與句中喚醒詞都認，說完即時反應不用等；辨識卡住自動重啟。OTA 手動檢查找到新版一定跳安裝提示（按過稍後也一樣）。順向500/300/100與對向不播不變。",
+ "sha256": "51b41d99982375d28b11336f93e8353aca14b76a86e479ccafb8f4454662caf3",
+ "url": "https://raw.githubusercontent.com/c294529-droid/hergoo-navi-ota/main/navi214.apk.b64",
+ "versionCode": 214,
+ "versionName": "小蔡導航V12.6"
 }
